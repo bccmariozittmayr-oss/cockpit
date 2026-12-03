@@ -1,0 +1,9 @@
+# Nie Klartext-Finanzdaten oder Passwoerter ins Repo
+*.json
+!daten.enc.json
+!manifest.json
+!test/demo.json
+*.txt
+.env
+node_modules/
+test/_lauf/
