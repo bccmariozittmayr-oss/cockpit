@@ -1,0 +1,110 @@
+:root {
+  --flaeche: #ffffff; --ebene: #f9f9f9; --text: #191919; --text2: #666666; --linie: #e6e6e6;
+  --privat: #257de0; --firma: #666666; --offen: #d28e05; --coach: #00a888; --gut: #0aac23; --warn: #fbb315;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --flaeche: #191919; --ebene: #0b0b0b; --text: #efefef; --text2: #9c9c9c; --linie: #2e2e2e;
+          --privat: #338ced; --firma: #9c9c9c; --offen: #d28e05; --coach: #00b894; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--ebene); color: var(--text);
+  font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+h1 { font-size: 1.4rem; margin: 0; }
+h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+.klein { font-size: .8rem; color: var(--text2); margin: .1rem 0 0; }
+[hidden] { display: none !important; }
+
+/* Sperrbildschirm */
+.sperre { max-width: 360px; margin: 12vh auto 0; padding: 1.5rem; text-align: center; }
+.sperre .logo { width: 64px; height: 64px; }
+.sperre form { display: grid; gap: .6rem; margin-top: 1.2rem; text-align: left; }
+.sperre input[type=password] { font-size: 1.1rem; padding: .7rem; border-radius: 10px; border: 1px solid var(--linie);
+  background: var(--flaeche); color: var(--text); }
+.merken { font-size: .9rem; color: var(--text2); display: flex; gap: .4rem; align-items: center; }
+button { font: inherit; cursor: pointer; }
+#oeffnen { padding: .75rem; border: 0; border-radius: 10px; background: var(--privat); color: #fff; font-weight: 600; }
+.meldung { color: #dc3c3d; min-height: 1.2em; margin: 0; font-size: .9rem; }
+
+/* App-Rahmen */
+.kopf { display: flex; justify-content: space-between; align-items: flex-start; padding: 1rem 1rem .4rem;
+  padding-top: max(1rem, env(safe-area-inset-top)); }
+.textknopf { background: none; border: 0; color: var(--text2); padding: .3rem; }
+.seite { padding: 0 1rem 6rem; max-width: 760px; margin: 0 auto; }
+.fuss { text-align: center; padding-bottom: 5.5rem; }
+.leiste { position: fixed; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr);
+  background: var(--flaeche); border-top: 1px solid var(--linie); padding-bottom: env(safe-area-inset-bottom); }
+.leiste button { background: none; border: 0; color: var(--text2); padding: .5rem 0 .55rem; font-size: .72rem;
+  display: flex; flex-direction: column; align-items: center; gap: .1rem; min-height: 52px; }
+.leiste button span { font-size: 1.05rem; }
+.leiste button.aktiv { color: var(--privat); font-weight: 600; }
+
+/* Karten und Kennzahlen */
+.karte { background: var(--flaeche); border-radius: 14px; padding: 1rem; margin-bottom: .9rem; }
+.kacheln { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: .9rem; }
+.kachel { background: var(--flaeche); border-radius: 14px; padding: .8rem .7rem; }
+.kachel .wert { font-size: 1.15rem; font-weight: 700; margin-top: .2rem; white-space: nowrap; }
+.kachel .titel { font-size: .78rem; color: var(--text2); display: flex; align-items: center; gap: .35rem; }
+.punkt { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.p-privat { background: var(--privat); } .p-firma { background: var(--firma); } .p-offen { background: var(--offen); } .p-coach { background: var(--coach); }
+
+/* Diagramm */
+.legende { display: flex; gap: 1rem; font-size: .8rem; color: var(--text2); margin-bottom: .4rem; }
+.legende span { display: flex; align-items: center; gap: .35rem; }
+svg.balken { width: 100%; height: auto; display: block; overflow: visible; }
+svg.balken text { fill: var(--text2); font-size: 11px; }
+svg.balken .gitter { stroke: var(--linie); stroke-width: 1; }
+svg.balken .ziel { fill: transparent; cursor: pointer; }
+.tooltip { position: fixed; z-index: 10; background: var(--text); color: var(--flaeche); border-radius: 8px;
+  padding: .45rem .6rem; font-size: .8rem; pointer-events: none; max-width: 220px; }
+.tooltip b { display: block; margin-bottom: .15rem; }
+
+/* Listen und Tabellen */
+table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+th, td { text-align: left; padding: .45rem .2rem; border-bottom: 1px solid var(--linie); }
+th { color: var(--text2); font-weight: 500; font-size: .78rem; }
+td.zahl, th.zahl { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.zeile { display: grid; grid-template-columns: 1fr auto; gap: .2rem .6rem; padding: .55rem 0; border-bottom: 1px solid var(--linie); }
+.zeile:last-child { border-bottom: 0; }
+.zeile .neben { font-size: .78rem; color: var(--text2); }
+.zeile .betrag { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; white-space: nowrap; }
+.balkenzeile { margin: .5rem 0; }
+.balkenzeile .kopfzeile { display: flex; justify-content: space-between; font-size: .88rem; }
+.balkenzeile .spur { height: 8px; background: var(--ebene); border-radius: 4px; margin-top: .25rem; overflow: hidden; }
+.balkenzeile .fuellung { height: 100%; border-radius: 4px; background: var(--privat); }
+.balkenzeile.firma .fuellung { background: var(--firma); }
+.marke { font-size: .7rem; padding: .05rem .4rem; border-radius: 6px; background: var(--ebene); color: var(--text2); margin-left: .3rem; }
+.suche { width: 100%; padding: .6rem .7rem; border-radius: 10px; border: 1px solid var(--linie); background: var(--flaeche);
+  color: var(--text); font-size: 1rem; margin-bottom: .5rem; }
+.hinweise { margin: 0; padding-left: 1.1rem; }
+.hinweise li { margin: .35rem 0; }
+.leer { color: var(--text2); text-align: center; padding: 1rem 0; }
+.mehr { width: 100%; margin-top: .5rem; padding: .55rem; border-radius: 10px; border: 1px solid var(--linie);
+  background: none; color: var(--text); }
+@media (max-width: 380px) { .kachel .wert { font-size: 1rem; } }
+
+/* Filterleiste */
+.filter { position: sticky; top: 0; z-index: 5; background: var(--ebene); padding: .5rem 0 .6rem; margin-bottom: .3rem; }
+.chips { display: flex; gap: .4rem; overflow-x: auto; padding-bottom: .4rem; }
+.chip { border: 1px solid var(--linie); background: var(--flaeche); color: var(--text); border-radius: 999px;
+  padding: .35rem .85rem; font-size: .85rem; white-space: nowrap; min-height: 34px; }
+.chip.an { color: var(--flaeche); border-color: transparent; background: var(--text); }
+.chip.c-privat.an { background: var(--privat); } .chip.c-firma.an { background: var(--firma); } .chip.c-offen.an { background: var(--offen); color: #0b0b0b; }
+.auswahlen { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .4rem; }
+.auswahlen select { width: 100%; padding: .45rem .4rem; border-radius: 10px; border: 1px solid var(--linie);
+  background: var(--flaeche); color: var(--text); font-size: .82rem; min-height: 36px; }
+.zuruecksetzen { margin-top: .3rem; font-size: .82rem; color: var(--privat); }
+@media (max-width: 420px) { .auswahlen { grid-template-columns: 1fr 1fr; } .auswahlen select:first-child { grid-column: 1 / -1; } }
+/* Farbkante je Buchung: blau privat, grau Firma, bernstein offen */
+.zeile.z-privat, .zeile.z-firma, .zeile.z-offen { padding-left: .6rem; border-left: 4px solid transparent; }
+.zeile.z-privat { border-left-color: var(--privat); } .zeile.z-firma { border-left-color: var(--firma); } .zeile.z-offen { border-left-color: var(--offen); }
+.balkenzeile.offen .fuellung { background: var(--offen); }
+.nav-privat { color: var(--privat); } .nav-firma { color: var(--firma); }
+.hinweise { font-size: .9rem; }
+
+.balkenzeile.coach .fuellung { background: var(--coach); }
+.fuellung.gutschrift { background: repeating-linear-gradient(45deg, var(--gut) 0 4px, transparent 4px 7px) !important; }
+.leiste button[data-seite=coach] span { color: var(--coach); }
+.leiste button[data-seite=coach].aktiv { color: var(--coach); }
+#s-coach h2 { color: var(--coach); }
+.zeile .betrag.plus { color: var(--gut); }

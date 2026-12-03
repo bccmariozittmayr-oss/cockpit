@@ -1,0 +1,3 @@
+#!/bin/sh
+# Sperre gegen Klartext im öffentlichen Repo (Codex-Befund 03.12.2026). Umgehen mit --no-verify ist verboten.
+exec node werkzeuge/commit-pruefung.js

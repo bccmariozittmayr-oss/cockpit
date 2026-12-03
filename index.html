@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#257de0">
+<title>Cockpit</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="sperre" class="sperre">
+  <img src="icon.svg" alt="" class="logo">
+  <h1>Cockpit</h1>
+  <form id="sperrform" autocomplete="off">
+    <label for="pw">Passwort</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <label class="merken"><input id="merken" type="checkbox" checked> Auf diesem Gerät merken</label>
+    <button type="submit" id="oeffnen">Öffnen</button>
+    <p id="sperrmeldung" class="meldung" role="alert"></p>
+  </form>
+</main>
+
+<div id="app" hidden>
+  <header class="kopf">
+    <div>
+      <h1 id="seitentitel">Übersicht</h1>
+      <p class="klein" id="stand"></p>
+    </div>
+    <button id="abmelden" class="textknopf" type="button">Abmelden</button>
+  </header>
+
+  <section id="s-uebersicht" class="seite"></section>
+  <section id="s-privat" class="seite" hidden></section>
+  <section id="s-firma" class="seite" hidden></section>
+  <section id="s-abos" class="seite" hidden></section>
+  <section id="s-coach" class="seite" hidden></section>
+
+  <footer class="fuss klein">v2026.12.03-1530</footer>
+
+  <nav class="leiste" aria-label="Seiten">
+    <button data-seite="uebersicht" class="aktiv" type="button"><span>◉</span>Übersicht</button>
+    <button data-seite="privat" type="button"><span class="nav-privat">●</span>Privat</button>
+    <button data-seite="firma" type="button"><span class="nav-firma">●</span>Firma</button>
+    <button data-seite="abos" type="button"><span>↻</span>Abos</button>
+    <button data-seite="coach" type="button"><span>★</span>Coach</button>
+  </nav>
+</div>
+<div id="tooltip" class="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

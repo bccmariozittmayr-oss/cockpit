@@ -1,0 +1,373 @@
+{
+ "stand": "03.12.2026 12:00",
+ "zeitraum": [
+  "04.05.2026",
+  "28.10.2026"
+ ],
+ "summen": {
+  "privat": 2781.5,
+  "firma": 2410,
+  "offen": 565
+ },
+ "monate": [],
+ "privatKategorien": [],
+ "firma": [],
+ "buchungen": [
+  {
+   "datum": "24.10.2026",
+   "text": "Supermarkt Muster",
+   "betrag": 142,
+   "zuordnung": "privat",
+   "kat": "Lebensmittel",
+   "art": "privat"
+  },
+  {
+   "datum": "20.10.2026",
+   "text": "Gemma Testkauf",
+   "betrag": 105,
+   "zuordnung": "Gemma (erstattet)",
+   "kat": "Einkauf",
+   "art": "firma"
+  },
+  {
+   "datum": "16.10.2026",
+   "text": "Hotel Beispiel",
+   "betrag": 68,
+   "zuordnung": "privat",
+   "kat": "Urlaub",
+   "art": "privat"
+  },
+  {
+   "datum": "12.10.2026",
+   "text": "Unbekannt Z",
+   "betrag": 31,
+   "zuordnung": "offen",
+   "kat": "?",
+   "art": "offen"
+  },
+  {
+   "datum": "08.10.2026",
+   "text": "Software Y",
+   "betrag": 294,
+   "zuordnung": "Firma dbcc",
+   "kat": "IT/Software",
+   "art": "firma"
+  },
+  {
+   "datum": "04.10.2026",
+   "text": "Werbeplattform X",
+   "betrag": 257,
+   "zuordnung": "Firma",
+   "kat": "Werbung",
+   "art": "firma"
+  },
+  {
+   "datum": "24.09.2026",
+   "text": "Streaming Demo",
+   "betrag": 220,
+   "zuordnung": "privat",
+   "kat": "Abo",
+   "art": "privat"
+  },
+  {
+   "datum": "20.09.2026",
+   "text": "Supermarkt Muster",
+   "betrag": 183,
+   "zuordnung": "privat",
+   "kat": "Lebensmittel",
+   "art": "privat"
+  },
+  {
+   "datum": "16.09.2026",
+   "text": "Gemma Testkauf",
+   "betrag": 146,
+   "zuordnung": "Gemma (erstattet)",
+   "kat": "Einkauf",
+   "art": "firma"
+  },
+  {
+   "datum": "12.09.2026",
+   "text": "Hotel Beispiel",
+   "betrag": 109,
+   "zuordnung": "privat",
+   "kat": "Urlaub",
+   "art": "privat"
+  },
+  {
+   "datum": "08.09.2026",
+   "text": "Unbekannt Z",
+   "betrag": 72,
+   "zuordnung": "offen",
+   "kat": "?",
+   "art": "offen"
+  },
+  {
+   "datum": "04.09.2026",
+   "text": "Software Y",
+   "betrag": 35,
+   "zuordnung": "Firma dbcc",
+   "kat": "IT/Software",
+   "art": "firma"
+  },
+  {
+   "datum": "24.08.2026",
+   "text": "Werbeplattform X",
+   "betrag": 298,
+   "zuordnung": "Firma",
+   "kat": "Werbung",
+   "art": "firma"
+  },
+  {
+   "datum": "20.08.2026",
+   "text": "Streaming Demo",
+   "betrag": 261,
+   "zuordnung": "privat",
+   "kat": "Abo",
+   "art": "privat"
+  },
+  {
+   "datum": "16.08.2026",
+   "text": "Supermarkt Muster",
+   "betrag": 224,
+   "zuordnung": "privat",
+   "kat": "Lebensmittel",
+   "art": "privat"
+  },
+  {
+   "datum": "12.08.2026",
+   "text": "Gemma Testkauf",
+   "betrag": 187,
+   "zuordnung": "Gemma (erstattet)",
+   "kat": "Einkauf",
+   "art": "firma"
+  },
+  {
+   "datum": "08.08.2026",
+   "text": "Hotel Beispiel",
+   "betrag": 150,
+   "zuordnung": "privat",
+   "kat": "Urlaub",
+   "art": "privat"
+  },
+  {
+   "datum": "04.08.2026",
+   "text": "Unbekannt Z",
+   "betrag": 113,
+   "zuordnung": "offen",
+   "kat": "?",
+   "art": "offen"
+  },
+  {
+   "datum": "24.07.2026",
+   "text": "Software Y",
+   "betrag": 76,
+   "zuordnung": "Firma dbcc",
+   "kat": "IT/Software",
+   "art": "firma"
+  },
+  {
+   "datum": "20.07.2026",
+   "text": "Werbeplattform X",
+   "betrag": 39,
+   "zuordnung": "Firma",
+   "kat": "Werbung",
+   "art": "firma"
+  },
+  {
+   "datum": "20.07.2026",
+   "text": "Demo Gutschrift Rückgabe",
+   "betrag": -45.5,
+   "zuordnung": "privat",
+   "kat": "Lebensmittel",
+   "art": "privat"
+  },
+  {
+   "datum": "16.07.2026",
+   "text": "Streaming Demo",
+   "betrag": 302,
+   "zuordnung": "privat",
+   "kat": "Abo",
+   "art": "privat"
+  },
+  {
+   "datum": "12.07.2026",
+   "text": "Supermarkt Muster",
+   "betrag": 265,
+   "zuordnung": "privat",
+   "kat": "Lebensmittel",
+   "art": "privat"
+  },
+  {
+   "datum": "08.07.2026",
+   "text": "Gemma Testkauf",
+   "betrag": 228,
+   "zuordnung": "Gemma (erstattet)",
+   "kat": "Einkauf",
+   "art": "firma"
+  },
+  {
+   "datum": "04.07.2026",
+   "text": "Hotel Beispiel",
+   "betrag": 191,
+   "zuordnung": "privat",
+   "kat": "Urlaub",
+   "art": "privat"
+  },
+  {
+   "datum": "24.06.2026",
+   "text": "Unbekannt Z",
+   "betrag": 154,
+   "zuordnung": "offen",
+   "kat": "?",
+   "art": "offen"
+  },
+  {
+   "datum": "20.06.2026",
+   "text": "Software Y",
+   "betrag": 117,
+   "zuordnung": "Firma dbcc",
+   "kat": "IT/Software",
+   "art": "firma"
+  },
+  {
+   "datum": "16.06.2026",
+   "text": "Werbeplattform X",
+   "betrag": 80,
+   "zuordnung": "Firma",
+   "kat": "Werbung",
+   "art": "firma"
+  },
+  {
+   "datum": "12.06.2026",
+   "text": "Streaming Demo",
+   "betrag": 43,
+   "zuordnung": "privat",
+   "kat": "Abo",
+   "art": "privat"
+  },
+  {
+   "datum": "08.06.2026",
+   "text": "Supermarkt Muster",
+   "betrag": 306,
+   "zuordnung": "privat",
+   "kat": "Lebensmittel",
+   "art": "privat"
+  },
+  {
+   "datum": "04.06.2026",
+   "text": "Gemma Testkauf",
+   "betrag": 269,
+   "zuordnung": "Gemma (erstattet)",
+   "kat": "Einkauf",
+   "art": "firma"
+  },
+  {
+   "datum": "24.05.2026",
+   "text": "Hotel Beispiel",
+   "betrag": 232,
+   "zuordnung": "privat",
+   "kat": "Urlaub",
+   "art": "privat"
+  },
+  {
+   "datum": "20.05.2026",
+   "text": "Unbekannt Z",
+   "betrag": 195,
+   "zuordnung": "offen",
+   "kat": "?",
+   "art": "offen"
+  },
+  {
+   "datum": "16.05.2026",
+   "text": "Software Y",
+   "betrag": 158,
+   "zuordnung": "Firma dbcc",
+   "kat": "IT/Software",
+   "art": "firma"
+  },
+  {
+   "datum": "12.05.2026",
+   "text": "Werbeplattform X",
+   "betrag": 121,
+   "zuordnung": "Firma",
+   "kat": "Werbung",
+   "art": "firma"
+  },
+  {
+   "datum": "08.05.2026",
+   "text": "Streaming Demo",
+   "betrag": 84,
+   "zuordnung": "privat",
+   "kat": "Abo",
+   "art": "privat"
+  },
+  {
+   "datum": "04.05.2026",
+   "text": "Supermarkt Muster",
+   "betrag": 47,
+   "zuordnung": "privat",
+   "kat": "Lebensmittel",
+   "art": "privat"
+  }
+ ],
+ "abos": [
+  {
+   "name": "Streaming Demo",
+   "art": "privat",
+   "zuordnung": "privat",
+   "betrag": 9.99,
+   "rhythmus": "monatlich",
+   "jahr": 119.88,
+   "anzahl": 6
+  },
+  {
+   "name": "Software Y",
+   "art": "firma",
+   "zuordnung": "Firma dbcc",
+   "betrag": 20,
+   "rhythmus": "monatlich",
+   "jahr": 240,
+   "anzahl": 6
+  }
+ ],
+ "amex": {
+  "punkte": 12345,
+  "punkteStand": "2026-12-03",
+  "guthabenGenutzt": 50
+ },
+ "hinweise": [
+  "Demo-Hinweis eins",
+  "Demo-Hinweis zwei"
+ ],
+ "vermoegen": {
+  "gesamt": 50000,
+  "positionen": [
+   {
+    "name": "Demo ETF Welt",
+    "wert": 30000
+   },
+   {
+    "name": "Demo Tagesgeld",
+    "wert": 20000
+   }
+  ]
+ },
+ "coach": {
+  "empfehlungen": [
+   {
+    "titel": "Demo-Empfehlung",
+    "text": "Nur ein Test",
+    "wirkung": "+10 €/Monat"
+   }
+  ],
+  "monatsplan": [
+   {
+    "tag": 2,
+    "von": "Girokonto",
+    "nach": "Depot",
+    "betrag": 500,
+    "zweck": "Demo-Sparplan"
+   }
+  ]
+ }
+}
