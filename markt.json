@@ -1,6 +1,6 @@
 {
  "v": 1,
- "stand": "2026-12-08T07:39:09.453Z",
+ "stand": "2026-12-08T07:41:38.480Z",
  "zins": {
   "wert": 2.5,
   "datum": "2026-12-08"
@@ -78,11 +78,11 @@
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3507.0408673205247,
+   "wert": 3504.83202945237,
    "waehrung": "EUR",
    "datum": "2026-12-08",
-   "tag": 0.08335425713574818,
-   "monat": -4.7145221636258565
+   "tag": 0.020318806104890896,
+   "monat": -4.77453577045075
   }
  ],
  "schlagzeilen": [
@@ -93,15 +93,15 @@
    "quelle": "derStandard"
   },
   {
-   "titel": "Der Bund holt sich mehr Macht über die Energiepolitik – aber nicht über die Windräder",
-   "link": "https://www.derstandard.at/story/3000000352861/der-bund-holt-sich-mehr-macht-ueber-die-energiepolitik-aber-nicht-ueber-die-windraeder?ref=rss",
-   "zeit": "2026-12-06T15:34:16.000Z",
-   "quelle": "derStandard"
-  },
-  {
    "titel": "Ölpreise legen zu, jüngster Rückgang vorerst gestoppt",
    "link": "https://www.derstandard.at/story/3000000352928/oelpreise-legen-zu-juengster-rueckgang-vorerst-gestoppt?ref=rss",
    "zeit": "2026-12-07T08:34:27.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Der Bund holt sich mehr Macht über die Energiepolitik – aber nicht über die Windräder",
+   "link": "https://www.derstandard.at/story/3000000352861/der-bund-holt-sich-mehr-macht-ueber-die-energiepolitik-aber-nicht-ueber-die-windraeder?ref=rss",
+   "zeit": "2026-12-06T15:34:16.000Z",
    "quelle": "derStandard"
   },
   {
