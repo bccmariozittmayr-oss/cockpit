@@ -1,7 +1,7 @@
 /* Prüft vor jedem Commit: nur erlaubte Dateien, daten.enc.json wirklich verschlüsselt, keine Klartext-Muster. */
 const { execSync } = require('child_process');
 const erlaubt = [/^index\.html$/, /^app\.(js|css)$/, /^manifest\.json$/, /^icon\.svg$/, /^daten\.enc\.json$/, /^README\.md$/,
-  /^\.gitignore$/, /^werkzeuge\/[\w.-]+\.js$/, /^werkzeuge\/hooks\/pre-commit$/, /^test\/[\w.-]+\.js$/, /^test\/demo\.json$/];
+  /^\.gitignore$/, /^markt\.json$/, /^\.github\/workflows\/markt\.yml$/, /^werkzeuge\/[\w.-]+\.js$/, /^werkzeuge\/hooks\/pre-commit$/, /^test\/[\w.-]+\.js$/, /^test\/demo\.json$/];
 const dateien = execSync('git diff --cached --name-only --diff-filter=ACMR', { encoding: 'utf8' }).split('\n').filter(Boolean);
 const fehler = [];
 for (const f of dateien) {

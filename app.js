@@ -98,6 +98,7 @@ function zeige(daten) {
   $('#sperre').hidden = true; $('#app').hidden = false;
   $('#stand').textContent = `Stand ${D.stand} · ${D.zeitraum[0]} – ${D.zeitraum[1]}`;
   alleSeiten();
+  ladeMarkt().then(() => { if (M) seiteUebersicht(); });
   document.querySelectorAll('.leiste button').forEach(b => b.addEventListener('click', () => wechsle(b.dataset.seite)));
   $('#abmelden').addEventListener('click', async () => { await vergissSchluessel(); location.reload(); });
 }
@@ -243,11 +244,58 @@ function gruppiert(L, schluessel) {
 }
 function alleSeiten() { seiteUebersicht(); seitePrivat(); seiteFirma(); seiteAbos(); seiteCoach(); }
 
+/* ---------- Markt heute (markt.json: öffentliche Marktdaten, täglich per GitHub Actions) ---------- */
+let M = null;
+async function ladeMarkt() {
+  try { const r = await fetch('markt.json', { cache: 'no-store' }); M = r.ok ? await r.json() : null; } catch { M = null; }
+  if (M && (M.v !== 1 || typeof M.stand !== 'string')) M = null;
+}
+const zahl = (x, d = 2) => Number(x).toLocaleString('de-AT', { minimumFractionDigits: d, maximumFractionDigits: d });
+const pct = (x, d = 1) => (x > 0 ? '+' : '') + zahl(x, d) + ' %';
+function marktKarte() {
+  if (!M) return null;
+  const stand = new Date(M.stand); const stunden = (Date.now() - stand) / 36e5;
+  const standText = stand.toLocaleString('de-AT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+  const kacheln = [];
+  if (M.zins) kacheln.push(kachel('EZB-Zins', zahl(M.zins.wert) + ' %'));
+  if (M.inflation?.at) kacheln.push(kachel('Inflation AT ' + monatName(M.inflation.at.monat), zahl(M.inflation.at.wert, 1) + ' %'));
+  if (M.eurusd) kacheln.push(kachel('1 € in $', zahl(M.eurusd.wert, 4)));
+  const kurse = (M.kurse || []).map(k => el('div', { class: 'zeile' },
+    el('div', {}, el('div', { text: k.name }), el('div', { class: 'neben', text: `1 Monat ${pct(k.monat)}${k.veraltet ? ' · nicht aktuell' : ''}` })),
+    el('div', { class: 'betrag' + (k.tag >= 0 ? ' plus' : ' minus'), text: `${zahl(k.wert, k.wert > 1000 ? 0 : 2)} · ${pct(k.tag)}` })));
+  // Persönlicher Bezug: nur hier im Browser gerechnet, nichts davon verlässt das Gerät
+  const bar = (D.vermoegen?.positionen || []).find(p => /bargeld/i.test(p.name));
+  let persoenlich = null;
+  if (bar && M.zins && M.inflation?.at) {
+    const netto = M.zins.wert * 0.725, real = netto - M.inflation.at.wert, proJahr = bar.wert * real / 100;
+    persoenlich = el('p', { class: 'markt-du', text: `Dein Bargeld bei Trade Republic (${eur0.format(bar.wert)}): ${zahl(M.zins.wert)} % Zins (TR folgt laut Presse dem EZB-Satz), nach 27,5 % KESt ${zahl(netto)} %, minus Inflation ${zahl(M.inflation.at.wert, 1)} % = real ${pct(real)}, also ${proJahr >= 0 ? '+' : '−'}${eur0.format(Math.abs(proJahr))} Kaufkraft pro Jahr.` });
+  }
+  const heute = new Date().toISOString().slice(0, 10);
+  const termine = (M.termine || []).filter(t => t.datum >= heute).map(t => {
+    const tage = Math.round((Date.parse(t.datum) - Date.parse(heute)) / 864e5);
+    return el('li', { text: `${t.datum.split('-').reverse().slice(0, 2).join('.')}. ${t.text}${tage === 0 ? ' (heute)' : ` (in ${tage} Tagen)`}` });
+  });
+  const news = (M.schlagzeilen || []).filter(n => typeof n.titel === 'string').slice(0, 8).map(n => el('li', {},
+    /^https:\/\/[^\s"'<>]+$/.test(n.link || '') ? el('a', { href: n.link, target: '_blank', rel: 'noopener noreferrer', text: n.titel }) : el('span', { text: n.titel }),
+    el('span', { class: 'klein', text: ' · ' + (n.quelle || '') })));
+  const warnungen = [];
+  if (stunden > 30) warnungen.push(`Das Update ist ausgeblieben, die Daten sind von ${standText}.`);
+  if (M.fehler?.length) warnungen.push('Heute nicht erreichbar: ' + M.fehler.join(', ') + ' (letzter Wert bleibt stehen).');
+  return karte(`Markt heute · ${standText}`,
+    ...warnungen.map(w => el('p', { class: 'markt-warn', text: w })),
+    kacheln.length ? el('div', { class: 'kacheln' }, ...kacheln) : null,
+    persoenlich,
+    termine.length ? el('ul', { class: 'hinweise termine' }, ...termine) : null,
+    kurse.length ? el('details', { class: 'markt-kurse' }, el('summary', { text: 'Kurse (Schlusskurs, Veränderung zum Vortag)' }), el('div', {}, ...kurse)) : null,
+    news.length ? el('div', {}, el('h3', { text: 'Schlagzeilen' }), el('ul', { class: 'hinweise' }, ...news)) : null,
+    el('p', { class: 'klein', text: 'Öffentliche Quellen: ' + (M.quellen || []).join(', ') + '. Information, keine Kaufempfehlung.' }));
+}
+
 /* ---------- Seiten ---------- */
 function seiteUebersicht() {
   const L = gefiltert();
   const anz = L.length;
-  $('#s-uebersicht').replaceChildren(filterleiste(),
+  $('#s-uebersicht').replaceChildren(marktKarte() || '', filterleiste(),
     el('div', { class: 'kacheln' },
       kachel('Privat', eur0.format(summe(L, 'privat')), 'privat'),
       kachel('Firma', eur0.format(summe(L, 'firma')), 'firma'),

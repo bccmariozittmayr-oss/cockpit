@@ -1,0 +1,146 @@
+{
+ "v": 1,
+ "stand": "2026-12-08T07:33:22.941Z",
+ "zins": {
+  "wert": 2.5,
+  "datum": "2026-12-08"
+ },
+ "eurusd": {
+  "wert": 1.0865,
+  "datum": "2026-12-07",
+  "monat": -2.808837999821079
+ },
+ "inflation": {
+  "at": {
+   "wert": 3.1,
+   "monat": "2026-11",
+   "vorher": 3.5
+  },
+  "ea": {
+   "wert": 3.7,
+   "monat": "2026-11",
+   "vorher": 4
+  }
+ },
+ "kurse": [
+  {
+   "sym": "EUNL.DE",
+   "name": "Weltaktien (MSCI World, €)",
+   "wert": 129.67999267578125,
+   "waehrung": "EUR",
+   "datum": "2026-12-04",
+   "tag": -0.9811810010623367,
+   "monat": 0.9614895723001338
+  },
+  {
+   "sym": "IS3N.DE",
+   "name": "Schwellenländer (MSCI EM, €)",
+   "wert": 44.882999420166016,
+   "waehrung": "EUR",
+   "datum": "2026-12-04",
+   "tag": -2.2710431942255416,
+   "monat": 0.9763956334166046
+  },
+  {
+   "sym": "^NDX",
+   "name": "Nasdaq 100 (US-Technik)",
+   "wert": 26454.1796875,
+   "waehrung": "USD",
+   "datum": "2026-12-07",
+   "tag": -1.6404704570079143,
+   "monat": -5.2080779597482145
+  },
+  {
+   "sym": "^GDAXI",
+   "name": "DAX",
+   "wert": 25799.359375,
+   "waehrung": "EUR",
+   "datum": "2026-12-07",
+   "tag": -0.45410802040464215,
+   "monat": -1.7810435294566385
+  },
+  {
+   "sym": "^ATX",
+   "name": "ATX (Wien)",
+   "wert": 6304.14013671875,
+   "waehrung": "EUR",
+   "datum": "2026-12-07",
+   "tag": 0.28762178465480126,
+   "monat": -3.9363260996086447
+  },
+  {
+   "sym": "GOLD",
+   "name": "Gold (€ je Unze)",
+   "wert": 3508.6976080735158,
+   "waehrung": "EUR",
+   "datum": "2026-12-08",
+   "tag": 0.7239458357181539,
+   "monat": -7.347187965199298
+  }
+ ],
+ "schlagzeilen": [
+  {
+   "titel": "Möglicher Cyberangriff: Hackergruppe will 80 Mio. Dollar von Nestlé",
+   "link": "https://www.derstandard.at/story/3000000353072/nestle-untersucht-m246glichen-hackerangriff?ref=rss",
+   "zeit": "2026-12-07T18:51:39.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Der Bund holt sich mehr Macht über die Energiepolitik – aber nicht über die Windräder",
+   "link": "https://www.derstandard.at/story/3000000352861/der-bund-holt-sich-mehr-macht-ueber-die-energiepolitik-aber-nicht-ueber-die-windraeder?ref=rss",
+   "zeit": "2026-12-06T15:34:16.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Ölpreise legen zu, jüngster Rückgang vorerst gestoppt",
+   "link": "https://www.derstandard.at/story/3000000352928/oelpreise-legen-zu-juengster-rueckgang-vorerst-gestoppt?ref=rss",
+   "zeit": "2026-12-07T08:34:27.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Marktbericht: Tech-Verluste bringen DAX nicht aus dem Tritt",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+   "zeit": "2026-12-08T06:29:48.000Z",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Wo die Energiewende gerade in Fahrt kommt",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+   "zeit": "2026-12-06T13:51:20.000Z",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+   "zeit": "2026-12-08T05:00:07.000Z",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "zeit": "2026-12-04T08:15:00.000Z",
+   "quelle": "EZB"
+  },
+  {
+   "titel": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "zeit": "2026-12-02T15:00:00.000Z",
+   "quelle": "EZB"
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2026-12-17",
+   "text": "EZB-Zinsentscheid"
+  }
+ ],
+ "fehler": [],
+ "quellen": [
+  "EZB-Datenportal",
+  "Eurostat (HVPI)",
+  "Yahoo Finance (Kurse, inoffiziell)",
+  "derStandard",
+  "tagesschau",
+  "EZB-Presse"
+ ]
+}

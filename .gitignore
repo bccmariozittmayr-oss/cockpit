@@ -2,6 +2,7 @@
 *.json
 !daten.enc.json
 !manifest.json
+!markt.json
 !test/demo.json
 *.txt
 .env

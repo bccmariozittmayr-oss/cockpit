@@ -1,0 +1,29 @@
+# Tägliches Markt-Update fürs Cockpit: holt öffentliche Marktdaten (ohne KI, ohne Schlüssel) und schreibt markt.json.
+# 04:00 UTC = 05:00 Wien im Winter, 06:00 im Sommer -> auch mit der üblichen GitHub-Verzögerung vor 06:30 fertig.
+name: Markt-Update
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: markt-update
+  cancel-in-progress: false
+jobs:
+  markt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Marktdaten holen
+        run: node werkzeuge/markt.js
+      - name: markt.json speichern
+        run: |
+          git config user.name "markt-update"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add markt.json
+          if git diff --cached --quiet; then echo "keine Änderung"; exit 0; fi
+          git commit -m "Markt-Update $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push

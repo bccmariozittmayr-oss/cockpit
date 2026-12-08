@@ -4,6 +4,12 @@ const { chromium } = require('C:/Users/Mario/Desktop/claude-code/BCC-Zentrale/01
 const ROOT = path.join(__dirname, '..'); const LAUF = path.join(__dirname, '_lauf');
 fs.rmSync(LAUF, { recursive: true, force: true }); fs.mkdirSync(LAUF);
 for (const f of ['index.html', 'app.js', 'app.css', 'manifest.json', 'icon.svg']) fs.copyFileSync(path.join(ROOT, f), path.join(LAUF, f));
+// Markt-Demo: veraltet (Warnung muss kommen) und mit einem bösartigen Link (darf nicht klickbar werden)
+fs.writeFileSync(path.join(LAUF, 'markt.json'), JSON.stringify({ v: 1, stand: '2026-01-01T05:00:00Z', zins: { wert: 2.5, datum: '2026-01-01' },
+  eurusd: { wert: 1.1, datum: '2026-01-01', monat: 0 }, inflation: { at: { wert: 3.1, monat: '2025-12' }, ea: { wert: 2, monat: '2025-12' } },
+  kurse: [{ sym: 'X', name: 'Demo-Index', wert: 100, waehrung: 'EUR', datum: '2026-01-01', tag: 1.2, monat: -3 }],
+  schlagzeilen: [{ titel: 'Demo-Schlagzeile sicher', link: 'https://example.org/a', quelle: 'Demo' }, { titel: 'Demo-Schlagzeile böse', link: 'javascript:alert(1)', quelle: 'Demo' }],
+  termine: [{ datum: '2099-01-01', text: 'Demo-Termin' }], fehler: ['Demo-Quelle'], quellen: ['Demo'] }));
 const PW = 'test-test-test-test-test'; fs.writeFileSync(path.join(LAUF, 'pw.txt'), PW);
 execFileSync('node', [path.join(ROOT, 'werkzeuge/verschluesseln.js'), path.join(__dirname, 'demo.json'), path.join(LAUF, 'pw.txt'), '--ziel=' + path.join(LAUF, 'daten.enc.json')], { stdio: 'inherit' });
 const typen = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml' };
@@ -20,9 +26,14 @@ srv.listen(0, '127.0.0.1', async () => {
   ok((await page.textContent('#sperrmeldung')).includes('stimmt nicht'), 'falsches Passwort wird abgelehnt');
   await page.fill('#pw', PW); await page.click('#oeffnen');
   await page.waitForSelector('#app:not([hidden])', { timeout: 15000 }); ok(true, 'richtiges Passwort öffnet');
-  const kpiPrivat = await page.textContent('#s-uebersicht .kachel .wert'); ok(/€/.test(kpiPrivat), 'Kachel Privat zeigt Betrag: ' + kpiPrivat);
+  await page.waitForSelector('#s-uebersicht .karte h2:has-text("Markt heute")', { timeout: 5000 }).catch(() => {});
+  const markt = await page.textContent('#s-uebersicht').catch(() => '');
+  ok(markt.includes('Markt heute') && markt.includes('Demo-Termin'), 'Markt-Karte mit Termin');
+  ok(markt.includes('ausgeblieben') && markt.includes('Demo-Quelle'), 'veraltetes Update und ausgefallene Quelle werden gemeldet');
+  ok(await page.locator('#s-uebersicht a[href^="https://example.org"]').count() === 1 && await page.locator('#s-uebersicht a[href^="javascript"]').count() === 0, 'nur https-Links klickbar, javascript-Link nicht');
+  const kpiPrivat = await page.textContent('#s-uebersicht > .kacheln .kachel .wert'); ok(/€/.test(kpiPrivat), 'Kachel Privat zeigt Betrag: ' + kpiPrivat);
   ok(await page.locator('#s-uebersicht svg.balken rect').count() > 6, 'Monatsdiagramm gezeichnet');
-  await page.click('#s-uebersicht .chip.c-firma'); const kpiNachFilter = await page.textContent('#s-uebersicht .kachel .wert');
+  await page.click('#s-uebersicht .chip.c-firma'); const kpiNachFilter = await page.textContent('#s-uebersicht > .kacheln .kachel .wert');
   ok(kpiNachFilter.replace(/\s/g, '') === '€0' || kpiNachFilter.includes('0'), 'Filter Firma setzt Privat-Kachel auf 0: ' + kpiNachFilter);
   await page.selectOption('#s-uebersicht select[aria-label=zeitraum]', '2026-07'); ok(await page.locator('#s-uebersicht svg.balken text').filter({ hasText: 'Jul 26' }).count() === 1, 'Zeitraum-Filter Juli');
   await page.click('#s-uebersicht .zuruecksetzen'); ok(await page.locator('#s-uebersicht .zuruecksetzen').isHidden(), 'Filter zurücksetzen');
@@ -44,6 +55,6 @@ srv.listen(0, '127.0.0.1', async () => {
   await p2.goto(url); await p2.waitForFunction(() => document.querySelector('#sperrmeldung').textContent.length > 0, null, { timeout: 5000 });
   ok((await p2.textContent('#sperrmeldung')).includes('nicht geladen'), 'manipulierte Datei (1 Mrd. Runden) wird sofort abgelehnt'); await p2.close();
   ok(konsole.length === 0, 'keine Konsolenfehler' + (konsole.length ? ': ' + konsole.join(' | ') : ''));
-  if (process.argv.includes('--bild')) { await page.fill('#pw', PW); await page.click('#oeffnen'); await page.waitForSelector('#app:not([hidden])'); await page.screenshot({ path: path.join(LAUF, 'uebersicht.png'), fullPage: true }); }
+  if (process.argv.includes('--bild')) { await page.fill('#pw', PW); await page.click('#oeffnen'); await page.waitForSelector('#app:not([hidden])'); await page.waitForTimeout(800); await page.screenshot({ path: path.join(LAUF, 'uebersicht.png'), fullPage: true }); }
   await browser.close(); srv.close(); console.log(fehler ? `\n${fehler} FEHLER` : '\nALLE TESTS OK'); process.exit(fehler ? 1 : 0);
 });
