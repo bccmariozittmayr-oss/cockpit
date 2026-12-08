@@ -37,7 +37,12 @@ srv.listen(0, '127.0.0.1', async () => {
   ok(kpiNachFilter.replace(/\s/g, '') === '€0' || kpiNachFilter.includes('0'), 'Filter Firma setzt Privat-Kachel auf 0: ' + kpiNachFilter);
   await page.selectOption('#s-uebersicht select[aria-label=zeitraum]', '2026-07'); ok(await page.locator('#s-uebersicht svg.balken text').filter({ hasText: 'Jul 26' }).count() === 1, 'Zeitraum-Filter Juli');
   await page.click('#s-uebersicht .zuruecksetzen'); ok(await page.locator('#s-uebersicht .zuruecksetzen').isHidden(), 'Filter zurücksetzen');
+  const iKnopf = page.locator('#s-uebersicht .i-knopf').first(); await iKnopf.click();
+  ok(await page.locator('#s-uebersicht .info:visible').count() === 1 && (await iKnopf.getAttribute('aria-expanded')) === 'true', 'i-Knopf klappt Erklärung auf');
+  await iKnopf.click(); ok(await page.locator('#s-uebersicht .info:visible').count() === 0, 'i-Knopf klappt Erklärung wieder zu');
+  ok((await page.textContent('#seitenhilfe')).includes('Märkten'), 'Seitenhilfe Start sichtbar');
   await page.click('.leiste button[data-seite=privat]'); ok(await page.isVisible('#s-privat'), 'Seite Privat');
+  ok((await page.textContent('#seitenhilfe')).includes('privat bezahlt'), 'Seitenhilfe wechselt mit der Seite');
   await page.fill('#s-privat .suche', 'Supermarkt'); const zeilen = await page.locator('#s-privat .zeile').count(); ok(zeilen > 0 && zeilen < 20, 'Suche filtert Buchungen: ' + zeilen);
   await page.click('.leiste button[data-seite=firma]'); ok((await page.textContent('#s-firma')).includes('Werbeplattform X'), 'Seite Firma mit Buchungen');
   await page.click('.leiste button[data-seite=abos]'); ok((await page.textContent('#s-abos')).includes('120'), 'Seite Abos mit Jahreswert (119,88 gerundet)');

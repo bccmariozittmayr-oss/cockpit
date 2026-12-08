@@ -7,7 +7,32 @@ const $ = s => document.querySelector(s);
 const eur = new Intl.NumberFormat('de-AT', { style: 'currency', currency: 'EUR' });
 const eur0 = new Intl.NumberFormat('de-AT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 const MONATE = ['Jän', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'];
-const TITEL = { uebersicht: 'Übersicht', privat: 'Privat', firma: 'Firma', abos: 'Abos', coach: 'Coach' };
+const TITEL = { uebersicht: 'Start', privat: 'Privat', firma: 'Firma', abos: 'Abos', coach: 'Vermögen' };
+// Ein Satz je Seite, steht immer unter dem Titel (Mario 08.12.2026: "besser zurechtfinden ... was was ist und was heißt")
+const HILFE = {
+  uebersicht: 'Oben: was heute an den Märkten los ist. Darunter: deine Ausgaben mit der Amex-Karte.',
+  privat: 'Alles, was du mit der Amex privat bezahlt hast: nach Kategorie und als Liste zum Durchsuchen.',
+  firma: 'Was du mit deiner privaten Karte für BCC oder dbcc bezahlt hast. Das holst du dir über die Buchhaltung zurück.',
+  abos: 'Alles, was regelmäßig abgebucht wird, aufs Jahr hochgerechnet. Gut zum Ausmisten.',
+  coach: 'Was du hast (Konten, Depot), was der Coach dir rät und was du wann geplant hast.',
+};
+// Erklärungen hinter dem i-Knopf jeder Karte
+const INFO = {
+  markt: 'Wird jeden Morgen automatisch aus öffentlichen Quellen geholt (EZB, Eurostat, Börsenkurse, Wirtschaftsnachrichten).\n• EZB-Zins: Zinssatz, den Banken bei der Europäischen Zentralbank bekommen. Danach richten sich die Sparzinsen, auch bei Trade Republic.\n• Inflation AT: um wie viel das Leben in Österreich binnen eines Jahres teurer wurde.\n• 1 € in $: Wechselkurs. Wichtig, weil viele ETFs und Gold in Dollar gehandelt werden.\n• Real: Zins nach Steuer minus Inflation. So viel Kaufkraft gewinnt oder verliert dein Geld wirklich.\n• Kurse: Schlusskurs des letzten Handelstags, daneben die Veränderung zum Vortag (grün gestiegen, rot gefallen) und über einen Monat.\nInformation, keine Kaufempfehlung.',
+  ausgaben: 'Grundlage sind deine Amex-Monatsabrechnungen.\n• Privat: für dich.\n• Für Firma: Ausgaben für BCC oder dbcc, die du mit der privaten Karte vorgestreckt hast.\n• Ungeklärt: noch nicht zugeordnet, dazu frage ich dich.\nDie Filter (Knöpfe und Auswahlfelder) wirken auf alle Seiten.',
+  monate: 'Ein Balken je Monat, aufgeteilt in Privat (blau), Firma (grau) und Ungeklärt (gelb). Antippen zeigt die Beträge.',
+  kategorien: 'Wofür im gewählten Zeitraum das meiste Geld weggeht.',
+  hinweise: 'Auffälligkeiten aus deinen Buchungen, die ich beim Auswerten gefunden habe.',
+  amex: 'Membership-Rewards-Punkte: Punktestand deiner Platinum-Karte.\nPlatinum-Guthaben genutzt: wie viel der jährlichen Gutschriften (z. B. Entertainment) du schon verbraucht hast.',
+  privatKat: 'Deine privaten Ausgaben nach Art. Die Zahl in Klammern ist die Anzahl der Buchungen.',
+  liste: 'Jede einzelne Buchung. Suche nach Händler, Kategorie oder Betrag. „Gutschrift“ heißt: Geld kam zurück.',
+  zuordnung: '„Firma“ = BCC GmbH, „Firma dbcc“ = dbcc GmbH, „Gemma (erstattet)“ = schon zurückbezahlt. Alles geht über die Buchhaltung auf dein Verrechnungskonto.',
+  firmaKat: 'Firmenausgaben nach Art, z. B. Werbung oder Software.',
+  abos: 'Monatliche Abos werden mal 12 gerechnet. Als Preis gilt der zuletzt bezahlte Betrag, Preiserhöhungen siehst du also sofort.',
+  vermoegen: 'Kontostände und Depot, zuletzt aus dem Finanzfluss Copilot übernommen.\n• Bargeld: Geld, das nicht angelegt ist und nur Zinsen bekommt.\n• Depot ETF: Fonds, die einen ganzen Index abbilden (z. B. die Weltbörse).\n• Depot Aktien: einzelne Firmen.',
+  empfehlungen: 'Tipps aus meiner Auswertung, Fristen stehen oben. Rechts steht, was es bringt oder kostet.',
+  monatsplan: 'Was du wann von wo nach wo verschieben willst, z. B. Geld für eine geplante Ausgabe oder den Sparplan.',
+};
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
 function el(tag, attrs = {}, ...kinder) {
@@ -96,7 +121,8 @@ let D = null;
 function zeige(daten) {
   D = daten;
   $('#sperre').hidden = true; $('#app').hidden = false;
-  $('#stand').textContent = `Stand ${D.stand} · ${D.zeitraum[0]} – ${D.zeitraum[1]}`;
+  $('#stand').textContent = `Daten vom ${D.stand} · Buchungen ${D.zeitraum[0]} – ${D.zeitraum[1]}`;
+  $('#seitenhilfe').textContent = HILFE.uebersicht;
   alleSeiten();
   ladeMarkt().then(() => { if (M) seiteUebersicht(); });
   document.querySelectorAll('.leiste button').forEach(b => b.addEventListener('click', () => wechsle(b.dataset.seite)));
@@ -105,10 +131,19 @@ function zeige(daten) {
 function wechsle(seite) {
   document.querySelectorAll('.seite').forEach(s => { s.hidden = s.id !== 's-' + seite; });
   document.querySelectorAll('.leiste button').forEach(b => b.classList.toggle('aktiv', b.dataset.seite === seite));
-  $('#seitentitel').textContent = TITEL[seite];
+  $('#seitentitel').textContent = TITEL[seite]; $('#seitenhilfe').textContent = HILFE[seite] || '';
   versteckeTooltip(); window.scrollTo(0, 0);
 }
 function karte(titel, ...inhalt) { return el('section', { class: 'karte' }, titel ? el('h2', { text: titel }) : null, ...inhalt); }
+// Kopfzeile mit i-Knopf: Tippen klappt die Erklärung auf und zu
+function kopfMitInfo(titel, info) {
+  const p = el('p', { class: 'info', text: info }); p.hidden = true;
+  const b = el('button', { type: 'button', class: 'i-knopf', 'aria-label': 'Erklärung: ' + titel, 'aria-expanded': 'false', text: 'i' });
+  b.addEventListener('click', () => { p.hidden = !p.hidden; b.setAttribute('aria-expanded', String(!p.hidden)); });
+  return [el('div', { class: 'kartenkopf' }, el('h2', { text: titel }), b), p];
+}
+function karteI(titel, info, ...inhalt) { return el('section', { class: 'karte' }, ...kopfMitInfo(titel, info), ...inhalt); }
+function abschnitt(titel, info) { return el('div', { class: 'abschnitt' }, ...kopfMitInfo(titel, info)); }
 function kachel(titel, wert, art) {
   return el('div', { class: 'kachel' },
     el('div', { class: 'titel' }, art ? el('span', { class: 'punkt p-' + art }) : null, titel),
@@ -157,7 +192,7 @@ function monatsDiagramm(monate) {
   return s;
 }
 function legende(arten) {
-  const namen = { privat: 'Privat', firma: 'Firma (vorgestreckt)', offen: 'Offen' };
+  const namen = { privat: 'Privat', firma: 'Firma (vorgestreckt)', offen: 'Ungeklärt' };
   return el('div', { class: 'legende' }, ...arten.map(a => el('span', {}, el('span', { class: 'punkt p-' + a }), namen[a])));
 }
 function tabelle(kopf, zeilen, zahlspalten) {
@@ -216,7 +251,7 @@ function filterleiste() {
   const monate = [...new Set(D.buchungen.map(monatVon))].sort().reverse();
   const zuord = [...new Set(D.buchungen.map(b => b.zuordnung))].sort();
   const kats = [...new Set(D.buchungen.map(b => b.kat))].sort((a, b) => a.localeCompare(b, 'de'));
-  const chips = el('div', { class: 'chips' }, ...[['alle', 'Alle'], ['privat', 'Privat'], ['firma', 'Firma'], ['offen', 'Offen']].map(([w, t]) => {
+  const chips = el('div', { class: 'chips' }, ...[['alle', 'Alle'], ['privat', 'Privat'], ['firma', 'Firma'], ['offen', 'Ungeklärt']].map(([w, t]) => {
     const c = el('button', { type: 'button', class: 'chip c-' + w + (F.art === w ? ' an' : ''), text: t });
     c.addEventListener('click', () => { F.art = w; alleSeiten(); }); return c;
   }));
@@ -287,7 +322,7 @@ function marktKarteBauen() {
   const warnungen = [];
   if (stunden > 30) warnungen.push(`Das Update ist ausgeblieben, die Daten sind von ${standText}.`);
   if (M.fehler?.length) warnungen.push('Heute nicht erreichbar: ' + M.fehler.join(', ') + ' (letzter Wert bleibt stehen).');
-  return karte(`Markt heute · ${standText}`,
+  return karteI(`Markt heute · ${standText}`, INFO.markt,
     ...warnungen.map(w => el('p', { class: 'markt-warn', text: w })),
     kacheln.length ? el('div', { class: 'kacheln' }, ...kacheln) : null,
     persoenlich,
@@ -301,17 +336,17 @@ function marktKarteBauen() {
 function seiteUebersicht() {
   const L = gefiltert();
   const anz = L.length;
-  $('#s-uebersicht').replaceChildren(marktKarte() || '', filterleiste(),
+  $('#s-uebersicht').replaceChildren(marktKarte() || '', abschnitt('Deine Ausgaben (Amex)', INFO.ausgaben), filterleiste(),
     el('div', { class: 'kacheln' },
       kachel('Privat', eur0.format(summe(L, 'privat')), 'privat'),
-      kachel('Firma', eur0.format(summe(L, 'firma')), 'firma'),
-      kachel('Offen', eur0.format(summe(L, 'offen')), 'offen')),
-    karte(`Ausgaben je Monat (${anz} Buchungen)`, legende(['privat', 'firma', 'offen']), anz ? monatsDiagramm(proMonat(L)) : el('p', { class: 'leer', text: 'Keine Buchungen für diesen Filter.' }),
+      kachel('Für Firma', eur0.format(summe(L, 'firma')), 'firma'),
+      kachel('Ungeklärt', eur0.format(summe(L, 'offen')), 'offen')),
+    karteI(`Ausgaben je Monat (${anz} Buchungen)`, INFO.monate, legende(['privat', 'firma', 'offen']), anz ? monatsDiagramm(proMonat(L)) : el('p', { class: 'leer', text: 'Keine Buchungen für diesen Filter.' }),
       el('details', {}, el('summary', { class: 'klein', text: 'Als Tabelle' }),
-        tabelle(['Monat', 'Privat', 'Firma', 'Offen'], proMonat(L).map(m => [monatName(m.monat), eur.format(m.privat), eur.format(m.firma), eur.format(m.offen)]), [1, 2, 3]))),
-    karte('Größte Kategorien', balkenListe(gruppiert(L, b => b.kat).slice(0, 8).map(g => ({ name: g.name, betrag: g.betrag, art: g.art })))),
-    D.hinweise?.length ? karte('Hinweise vom Coach', el('ul', { class: 'hinweise' }, ...D.hinweise.map(h => el('li', { text: h })))) : null,
-    D.amex ? karte('Amex', tabelle(['', ''], [
+        tabelle(['Monat', 'Privat', 'Firma', 'Ungeklärt'], proMonat(L).map(m => [monatName(m.monat), eur.format(m.privat), eur.format(m.firma), eur.format(m.offen)]), [1, 2, 3]))),
+    karteI('Größte Kategorien', INFO.kategorien, balkenListe(gruppiert(L, b => b.kat).slice(0, 8).map(g => ({ name: g.name, betrag: g.betrag, art: g.art })))),
+    D.hinweise?.length ? karteI('Hinweise vom Coach', INFO.hinweise, el('ul', { class: 'hinweise' }, ...D.hinweise.map(h => el('li', { text: h })))) : null,
+    D.amex ? karteI('Amex-Karte', INFO.amex, tabelle(['', ''], [
       ['Membership-Rewards-Punkte', (D.amex.punkte ?? '–').toLocaleString('de-AT') + (D.amex.punkteStand ? ` (Stand ${D.amex.punkteStand.split('-').reverse().join('.')})` : '')],
       ['Platinum-Guthaben genutzt', eur.format(D.amex.guthabenGenutzt)]], [1])) : null);
 }
@@ -321,24 +356,24 @@ function seitePrivat() {
   $('#s-privat').replaceChildren(filterleiste(),
     el('div', { class: 'kacheln' }, kachel('Privat', eur0.format(summe(L)), 'privat'),
       kachel('Ø pro Monat', eur0.format(summe(L) / mon)), kachel('Buchungen', String(L.length))),
-    karte('Nach Kategorie', balkenListe(gruppiert(L, b => b.kat).map(g => ({ name: `${g.name} (${g.anzahl}×)`, betrag: g.betrag, art: 'privat' })))),
-    karte('Buchungen privat', buchungsListe(L)));
+    karteI('Nach Kategorie', INFO.privatKat, balkenListe(gruppiert(L, b => b.kat).map(g => ({ name: `${g.name} (${g.anzahl}×)`, betrag: g.betrag, art: 'privat' })))),
+    karteI('Buchungen privat', INFO.liste, buchungsListe(L)));
 }
 function seiteFirma() {
   const L = gefiltert('art').filter(b => b.art === 'firma');
   $('#s-firma').replaceChildren(filterleiste(),
     el('div', { class: 'kacheln' }, kachel('Vorgestreckt', eur0.format(summe(L)), 'firma'),
       kachel('Buchungen', String(L.length)), kachel('Anbieter', String(new Set(L.map(b => b.text.split(/[ *]/)[0])).size))),
-    karte('Je Zuordnung', tabelle(['Zuordnung', 'Betrag'], gruppiert(L, b => b.zuordnung).map(g => [g.name, eur.format(g.betrag)]), [1]),
+    karteI('Je Firma', INFO.zuordnung, tabelle(['Firma', 'Betrag'], gruppiert(L, b => b.zuordnung).map(g => [g.name, eur.format(g.betrag)]), [1]),
       el('p', { class: 'klein', text: '„Firma“ = noch nicht auf BCC/dbcc aufgeteilt. Geht über die Buchhaltung aufs Verrechnungskonto.' })),
-    karte('Je Kategorie', balkenListe(gruppiert(L, b => b.kat).map(g => ({ name: `${g.name} (${g.anzahl}×)`, betrag: g.betrag, art: 'firma' })))),
-    karte('Buchungen Firma', buchungsListe(L)));
+    karteI('Je Kategorie', INFO.firmaKat, balkenListe(gruppiert(L, b => b.kat).map(g => ({ name: `${g.name} (${g.anzahl}×)`, betrag: g.betrag, art: 'firma' })))),
+    karteI('Buchungen Firma', INFO.liste, buchungsListe(L)));
 }
 function seiteAbos() {
   const teil = art => D.abos.filter(a => a.art === art);
-  const block = (titel, art, liste) => karte(titel,
+  const block = (titel, art, liste) => karteI(titel, INFO.abos,
     liste.length ? el('div', {}, ...liste.map(a => el('div', { class: 'zeile z-' + art },
-      el('div', {}, el('div', { text: a.name }), el('div', { class: 'neben', text: `${eur.format(a.betrag)} ${a.rhythmus === 'monatlich' ? 'pro Monat' : '(einmal/jährlich)'}` })),
+      el('div', {}, el('div', { text: a.name }), el('div', { class: 'neben', text: `${eur.format(a.betrag)} ${a.rhythmus === 'monatlich' ? 'pro Monat' : '(einmal/jährlich)'}${a.seit ? ' · zuletzt ' + a.seit : ''}` })),
       el('div', { class: 'betrag', text: eur0.format(a.jahr) + ' /Jahr' })))) : el('p', { class: 'leer', text: 'Keine.' }),
     liste.length ? el('p', { class: 'klein', text: 'Hochgerechnet: ' + eur0.format(liste.reduce((s, a) => s + a.jahr, 0)) + ' pro Jahr' }) : null);
   $('#s-abos').replaceChildren(
@@ -351,15 +386,15 @@ function seiteAbos() {
 function seiteCoach() {
   const s = $('#s-coach'); const teile = [];
   if (D.vermoegen) {
-    teile.push(karte('Vermögen', el('div', { class: 'kacheln' }, kachel('Gesamt', eur0.format(D.vermoegen.gesamt), 'coach')),
+    teile.push(karteI('Vermögen', INFO.vermoegen, el('div', { class: 'kacheln' }, kachel('Gesamt', eur0.format(D.vermoegen.gesamt), 'coach')),
       balkenListe((D.vermoegen.positionen || []).map(p => ({ name: p.name, betrag: p.wert })), 'coach')));
   }
   if (D.coach?.empfehlungen?.length) {
-    teile.push(karte('Empfehlungen', el('div', {}, ...D.coach.empfehlungen.map(e => el('div', { class: 'zeile' },
+    teile.push(karteI('Empfehlungen', INFO.empfehlungen, el('div', {}, ...D.coach.empfehlungen.map(e => el('div', { class: 'zeile' },
       el('div', {}, el('div', { text: e.titel }), el('div', { class: 'neben', text: e.text })), el('div', { class: 'betrag', text: e.wirkung || '' }))))));
   }
   if (D.coach?.monatsplan?.length) {
-    teile.push(karte('Monatsplan', tabelle(['Tag', 'Von → Nach', 'Betrag', 'Wozu'],
+    teile.push(karteI('Monatsplan', INFO.monatsplan, tabelle(['Tag', 'Von → Nach', 'Betrag', 'Wozu'],
       D.coach.monatsplan.map(m => [String(m.tag), `${m.von} → ${m.nach}`, eur.format(m.betrag), m.zweck]), [2])));
   }
   if (!teile.length) {
