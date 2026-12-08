@@ -13,8 +13,9 @@ const TERMINE = [
 ];
 // Kurse: breite Märkte, keine persönlichen Depotpositionen (das Repo ist öffentlich)
 const KURSE = [
-  { sym: 'EUNL.DE', name: 'Weltaktien (MSCI World, €)' },
-  { sym: 'IS3N.DE', name: 'Schwellenländer (MSCI EM, €)' },
+  // bewusst US-gelistete Index-ETFs (in Europa nicht kaufbar), damit nichts auf die eigenen Depotpositionen schließen lässt
+  { sym: 'URTH', name: 'Weltaktien (MSCI World, $)' },
+  { sym: 'EEM', name: 'Schwellenländer (MSCI EM, $)' },
   { sym: '^NDX', name: 'Nasdaq 100 (US-Technik)' },
   { sym: '^GDAXI', name: 'DAX' },
   { sym: '^ATX', name: 'ATX (Wien)' },
@@ -65,17 +66,18 @@ async function kurs(sym) {
   return { wert: letzt.c, waehrung: r.meta.currency, datum: new Date(letzt.t * 1000).toISOString().slice(0, 10),
     tag: (letzt.c / vor.c - 1) * 100, monat: (letzt.c / erst.c - 1) * 100 };
 }
+const ALT_TAGE = 4; // Kurs älter als so viele Tage = 'nicht aktuell'
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
-function sauber(s) {
+function sauber(s, max = 180) {
   return String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]*>/g, '')
     .replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(parseInt(e.slice(1).replace(/^x/i, ''), /^#x/i.test(e) ? 16 : 10)) : (ENT[e.toLowerCase()] ?? m))
-    .replace(/\s+/g, ' ').trim().slice(0, 180);
+    .replace(/\s+/g, ' ').trim().slice(0, max);
 }
 async function schlagzeilen(f) {
   const x = await holen(f.url);
   const items = [...x.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map(m => m[0]).map(it => ({
     titel: sauber((it.match(/<title>([\s\S]*?)<\/title>/i) || [])[1]),
-    link: sauber((it.match(/<link>([\s\S]*?)<\/link>/i) || [])[1]),
+    link: sauber((it.match(/<link>([\s\S]*?)<\/link>/i) || [])[1], 2000),
     zeit: sauber((it.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1]),
     quelle: f.quelle,
   })).filter(i => i.titel && /^https:\/\/[^\s"'<>]+$/.test(i.link));
@@ -91,7 +93,7 @@ async function schlagzeilen(f) {
 
   const zins = await versuch('EZB-Leitzins', async () => { const L = await ezb('FM/D.U2.EUR.4F.KR.DFR.LEV', 1); return { wert: L[0].wert, datum: L[0].zeit }; }, alt.zins);
   const usd = await versuch('EUR/USD', async () => { const L = await ezb('EXR/D.USD.EUR.SP00.A', 25); const a = L[L.length - 1];
-    return { wert: a.wert, datum: a.zeit, monat: (a.wert / L[0].wert - 1) * 100 }; }, alt.eurusd);
+    return { wert: a.wert, datum: a.zeit, vortag: L.length > 1 ? L[L.length - 2].wert : a.wert, erster: L[0].wert, monat: (a.wert / L[0].wert - 1) * 100 }; }, alt.eurusd);
   const infAT = await versuch('Inflation AT', async () => { const L = await hvpi('AT'); const a = L[L.length - 1]; return { wert: a.wert, monat: a.zeit, vorher: L.length > 1 ? L[0].wert : null }; }, alt.inflation?.at);
   const infEA = await versuch('Inflation Eurozone', async () => { const L = await hvpi('EA'); const a = L[L.length - 1]; return { wert: a.wert, monat: a.zeit, vorher: L.length > 1 ? L[0].wert : null }; }, alt.inflation?.ea);
 
@@ -99,12 +101,15 @@ async function schlagzeilen(f) {
   for (const k of KURSE) {
     const altK = (alt.kurse || []).find(a => a.sym === k.sym);
     const r = await versuch(k.name, () => kurs(k.sym), null);
-    if (r) kurse.push({ sym: k.sym, name: k.name, ...r }); else if (altK) kurse.push({ ...altK, veraltet: true });
+    if (r) kurse.push({ sym: k.sym, name: k.name, ...r, veraltet: (Date.now() - Date.parse(r.datum)) / 864e5 > ALT_TAGE });
+    else if (altK) kurse.push({ ...altK, veraltet: true });
   }
   // Gold in €/Unze = Gold-Future (USD) / EUR-USD (EZB-Referenzkurs)
   const g = await versuch('Gold', () => kurs('GC=F'), null);
   const altGold = (alt.kurse || []).find(a => a.sym === 'GOLD');
-  if (g && usd?.wert) kurse.push({ sym: 'GOLD', name: 'Gold (€ je Unze)', wert: g.wert / usd.wert, waehrung: 'EUR', datum: g.datum, tag: g.tag, monat: g.monat });
+  // Prozent in €: Gold-Veränderung in $ bereinigt um die Veränderung des Euro-Kurses (EZB-Referenzkurse)
+  if (g && usd?.wert) kurse.push({ sym: 'GOLD', name: 'Gold (€ je Unze)', wert: g.wert / usd.wert, waehrung: 'EUR', datum: g.datum,
+    tag: ((1 + g.tag / 100) / (usd.wert / (usd.vortag || usd.wert)) - 1) * 100, monat: ((1 + g.monat / 100) / (usd.wert / (usd.erster || usd.wert)) - 1) * 100 });
   else if (altGold) kurse.push({ ...altGold, veraltet: true });
 
   let news = [];

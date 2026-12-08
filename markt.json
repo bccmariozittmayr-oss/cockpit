@@ -1,6 +1,6 @@
 {
  "v": 1,
- "stand": "2026-12-08T07:33:22.941Z",
+ "stand": "2026-12-08T07:39:09.453Z",
  "zins": {
   "wert": 2.5,
   "datum": "2026-12-08"
@@ -8,6 +8,8 @@
  "eurusd": {
   "wert": 1.0865,
   "datum": "2026-12-07",
+  "vortag": 1.0801,
+  "erster": 1.1179,
   "monat": -2.808837999821079
  },
  "inflation": {
@@ -24,22 +26,24 @@
  },
  "kurse": [
   {
-   "sym": "EUNL.DE",
-   "name": "Weltaktien (MSCI World, €)",
-   "wert": 129.67999267578125,
-   "waehrung": "EUR",
-   "datum": "2026-12-04",
-   "tag": -0.9811810010623367,
-   "monat": 0.9614895723001338
+   "sym": "URTH",
+   "name": "Weltaktien (MSCI World, $)",
+   "wert": 196.75,
+   "waehrung": "USD",
+   "datum": "2026-12-07",
+   "tag": -0.7566204287515754,
+   "monat": -3.94004835252465,
+   "veraltet": false
   },
   {
-   "sym": "IS3N.DE",
-   "name": "Schwellenländer (MSCI EM, €)",
-   "wert": 44.882999420166016,
-   "waehrung": "EUR",
-   "datum": "2026-12-04",
-   "tag": -2.2710431942255416,
-   "monat": 0.9763956334166046
+   "sym": "EEM",
+   "name": "Schwellenländer (MSCI EM, $)",
+   "wert": 58.029998779296875,
+   "waehrung": "USD",
+   "datum": "2026-12-07",
+   "tag": -1.8603116336006864,
+   "monat": -4.9156153694987275,
+   "veraltet": false
   },
   {
    "sym": "^NDX",
@@ -48,7 +52,8 @@
    "waehrung": "USD",
    "datum": "2026-12-07",
    "tag": -1.6404704570079143,
-   "monat": -5.2080779597482145
+   "monat": -5.2080779597482145,
+   "veraltet": false
   },
   {
    "sym": "^GDAXI",
@@ -57,7 +62,8 @@
    "waehrung": "EUR",
    "datum": "2026-12-07",
    "tag": -0.45410802040464215,
-   "monat": -1.7810435294566385
+   "monat": -1.7810435294566385,
+   "veraltet": false
   },
   {
    "sym": "^ATX",
@@ -66,16 +72,17 @@
    "waehrung": "EUR",
    "datum": "2026-12-07",
    "tag": 0.28762178465480126,
-   "monat": -3.9363260996086447
+   "monat": -3.9363260996086447,
+   "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3508.6976080735158,
+   "wert": 3507.0408673205247,
    "waehrung": "EUR",
    "datum": "2026-12-08",
-   "tag": 0.7239458357181539,
-   "monat": -7.347187965199298
+   "tag": 0.08335425713574818,
+   "monat": -4.7145221636258565
   }
  ],
  "schlagzeilen": [

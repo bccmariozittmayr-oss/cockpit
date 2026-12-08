@@ -254,6 +254,10 @@ const zahl = (x, d = 2) => Number(x).toLocaleString('de-AT', { minimumFractionDi
 const pct = (x, d = 1) => (x > 0 ? '+' : '') + zahl(x, d) + ' %';
 function marktKarte() {
   if (!M) return null;
+  try { return marktKarteBauen(); } catch (e) { return null; } // kaputte markt.json darf die Seite nie blockieren
+}
+const lokalesDatum = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+function marktKarteBauen() {
   const stand = new Date(M.stand); const stunden = (Date.now() - stand) / 36e5;
   const standText = stand.toLocaleString('de-AT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
   const kacheln = [];
@@ -261,16 +265,18 @@ function marktKarte() {
   if (M.inflation?.at) kacheln.push(kachel('Inflation AT ' + monatName(M.inflation.at.monat), zahl(M.inflation.at.wert, 1) + ' %'));
   if (M.eurusd) kacheln.push(kachel('1 € in $', zahl(M.eurusd.wert, 4)));
   const kurse = (M.kurse || []).map(k => el('div', { class: 'zeile' },
-    el('div', {}, el('div', { text: k.name }), el('div', { class: 'neben', text: `1 Monat ${pct(k.monat)}${k.veraltet ? ' · nicht aktuell' : ''}` })),
+    el('div', {}, el('div', { text: k.name }), el('div', { class: 'neben', text: `${String(k.datum || '').split('-').reverse().slice(0, 2).join('.')}. · 1 Monat ${pct(k.monat)}${k.veraltet ? ' · nicht aktuell' : ''}` })),
     el('div', { class: 'betrag' + (k.tag >= 0 ? ' plus' : ' minus'), text: `${zahl(k.wert, k.wert > 1000 ? 0 : 2)} · ${pct(k.tag)}` })));
   // Persönlicher Bezug: nur hier im Browser gerechnet, nichts davon verlässt das Gerät
   const bar = (D.vermoegen?.positionen || []).find(p => /bargeld/i.test(p.name));
   let persoenlich = null;
   if (bar && M.zins && M.inflation?.at) {
-    const netto = M.zins.wert * 0.725, real = netto - M.inflation.at.wert, proJahr = bar.wert * real / 100;
-    persoenlich = el('p', { class: 'markt-du', text: `Dein Bargeld bei Trade Republic (${eur0.format(bar.wert)}): ${zahl(M.zins.wert)} % Zins (TR folgt laut Presse dem EZB-Satz), nach 27,5 % KESt ${zahl(netto)} %, minus Inflation ${zahl(M.inflation.at.wert, 1)} % = real ${pct(real)}, also ${proJahr >= 0 ? '+' : '−'}${eur0.format(Math.abs(proJahr))} Kaufkraft pro Jahr.` });
+    // KESt: 25 % für Sparzinsen, bei ausländischer Bank laut BMF ev. 27,5 % – nicht belegt, daher beide Werte
+    const inf = M.inflation.at.wert, real25 = M.zins.wert * 0.75 - inf, real275 = M.zins.wert * 0.725 - inf;
+    const j = r => (r >= 0 ? '+' : '−') + eur0.format(Math.abs(bar.wert * r / 100));
+    persoenlich = el('p', { class: 'markt-du', text: `Dein Bargeld bei Trade Republic (${eur0.format(bar.wert)}): ${zahl(M.zins.wert)} % Zins (TR folgt laut Presse dem EZB-Satz), nach KESt (25 % bzw. 27,5 %, Steuerberater fragen) und minus Inflation ${zahl(inf, 1)} % real ${pct(real25)} bis ${pct(real275)}, also ${j(real25)} bis ${j(real275)} Kaufkraft pro Jahr.` });
   }
-  const heute = new Date().toISOString().slice(0, 10);
+  const heute = lokalesDatum();
   const termine = (M.termine || []).filter(t => t.datum >= heute).map(t => {
     const tage = Math.round((Date.parse(t.datum) - Date.parse(heute)) / 864e5);
     return el('li', { text: `${t.datum.split('-').reverse().slice(0, 2).join('.')}. ${t.text}${tage === 0 ? ' (heute)' : ` (in ${tage} Tagen)`}` });
