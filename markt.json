@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-08T07:41:38.480Z",
+ "stand": "2026-12-09T17:30:26.516Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-08"
+  "datum": "2026-12-09"
  },
  "eurusd": {
-  "wert": 1.0865,
-  "datum": "2026-12-07",
-  "vortag": 1.0801,
-  "erster": 1.1179,
-  "monat": -2.808837999821079
+  "wert": 1.088,
+  "datum": "2026-12-09",
+  "vortag": 1.0846,
+  "erster": 1.1224,
+  "monat": -3.064861012116893
  },
  "inflation": {
   "at": {
@@ -28,98 +28,98 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 196.75,
+   "wert": 197.27000427246094,
    "waehrung": "USD",
-   "datum": "2026-12-07",
-   "tag": -0.7566204287515754,
-   "monat": -3.94004835252465,
+   "datum": "2026-12-09",
+   "tag": -0.15689723439663572,
+   "monat": -3.6861648187555107,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 58.029998779296875,
+   "wert": 58.60499954223633,
    "waehrung": "USD",
-   "datum": "2026-12-07",
-   "tag": -1.8603116336006864,
-   "monat": -4.9156153694987275,
+   "datum": "2026-12-09",
+   "tag": 0.3166747331213582,
+   "monat": -3.973454506905838,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 26454.1796875,
+   "wert": 26727.076171875,
    "waehrung": "USD",
-   "datum": "2026-12-07",
-   "tag": -1.6404704570079143,
-   "monat": -5.2080779597482145,
+   "datum": "2026-12-09",
+   "tag": 0.13373348006258112,
+   "monat": -4.230221810832846,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25799.359375,
+   "wert": 25975.259765625,
    "waehrung": "EUR",
-   "datum": "2026-12-07",
-   "tag": -0.45410802040464215,
-   "monat": -1.7810435294566385,
+   "datum": "2026-12-09",
+   "tag": 0.8395885447457951,
+   "monat": -1.1113853197768364,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6304.14013671875,
+   "wert": 6380.16015625,
    "waehrung": "EUR",
-   "datum": "2026-12-07",
-   "tag": 0.28762178465480126,
-   "monat": -3.9363260996086447,
+   "datum": "2026-12-09",
+   "tag": 1.3158076339452984,
+   "monat": -2.777918734325613,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3504.83202945237,
+   "wert": 3499.2646610035613,
    "waehrung": "EUR",
-   "datum": "2026-12-08",
-   "tag": 0.020318806104890896,
-   "monat": -4.77453577045075
+   "datum": "2026-12-09",
+   "tag": -0.04734261108620963,
+   "monat": -4.543087726080996
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Möglicher Cyberangriff: Hackergruppe will 80 Mio. Dollar von Nestlé",
-   "link": "https://www.derstandard.at/story/3000000353072/nestle-untersucht-m246glichen-hackerangriff?ref=rss",
-   "zeit": "2026-12-07T18:51:39.000Z",
+   "titel": "Hoher Zeitdruck, dicke Bretter: Wer zahlt für die Landwirtschaft in Europa, wenn Budgets knapper werden?",
+   "link": "https://www.derstandard.at/story/3000000353204/hoher-zeitdruck-dicke-bretter-wer-zahlt-fuer-die-landwirtschaft-in-europa-wenn-budgets-knapper-werden?ref=rss",
+   "zeit": "2026-12-09T15:37:06.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Ölpreise legen zu, jüngster Rückgang vorerst gestoppt",
-   "link": "https://www.derstandard.at/story/3000000352928/oelpreise-legen-zu-juengster-rueckgang-vorerst-gestoppt?ref=rss",
-   "zeit": "2026-12-07T08:34:27.000Z",
+   "titel": "Trump soll Fed zu Zinssenkung gedrängt haben – an der Börse rechnet niemand damit",
+   "link": "https://www.derstandard.at/story/3000000353222/trump-soll-fed-zu-zinssenkung-gedraengt-haben-an-der-boerse-rechnet-niemand-damit?ref=rss",
+   "zeit": "2026-12-09T14:30:56.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Der Bund holt sich mehr Macht über die Energiepolitik – aber nicht über die Windräder",
-   "link": "https://www.derstandard.at/story/3000000352861/der-bund-holt-sich-mehr-macht-ueber-die-energiepolitik-aber-nicht-ueber-die-windraeder?ref=rss",
-   "zeit": "2026-12-06T15:34:16.000Z",
+   "titel": "Konten für digitalen Euro laut EZB-Chefin auf 3000 Euro begrenzt",
+   "link": "https://www.derstandard.at/story/3000000353317/konten-f252r-digitalen-euro-laut-ezb-chefin-auf-3000-euro-begrenzt?ref=rss",
+   "zeit": "2026-12-09T12:35:05.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Marktbericht: Tech-Verluste bringen DAX nicht aus dem Tritt",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-   "zeit": "2026-12-08T06:29:48.000Z",
+   "titel": "DIW erwartet weniger Wachstum für Deutschland",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
+   "zeit": "2026-12-09T12:36:58.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Wo die Energiewende gerade in Fahrt kommt",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
-   "zeit": "2026-12-06T13:51:20.000Z",
+   "titel": "Marktbericht: DAX auf Klettertour",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+   "zeit": "2026-12-09T17:06:50.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
-   "zeit": "2026-12-08T05:00:07.000Z",
+   "titel": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
+   "zeit": "2026-12-08T12:38:02.000Z",
    "quelle": "tagesschau"
   },
   {
