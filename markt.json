@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-09T17:30:26.516Z",
+ "stand": "2026-12-10T19:04:33.034Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-09"
+  "datum": "2026-12-10"
  },
  "eurusd": {
-  "wert": 1.088,
-  "datum": "2026-12-09",
-  "vortag": 1.0846,
-  "erster": 1.1224,
-  "monat": -3.064861012116893
+  "wert": 1.0855,
+  "datum": "2026-12-10",
+  "vortag": 1.088,
+  "erster": 1.1165,
+  "monat": -2.7765338110165794
  },
  "inflation": {
   "at": {
@@ -28,110 +28,110 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 197.27000427246094,
+   "wert": 192.4250030517578,
    "waehrung": "USD",
-   "datum": "2026-12-09",
-   "tag": -0.15689723439663572,
-   "monat": -3.6861648187555107,
+   "datum": "2026-12-10",
+   "tag": -2.6534098071396173,
+   "monat": -5.609240422033579,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 58.60499954223633,
+   "wert": 57.119998931884766,
    "waehrung": "USD",
-   "datum": "2026-12-09",
-   "tag": 0.3166747331213582,
-   "monat": -3.973454506905838,
+   "datum": "2026-12-10",
+   "tag": -3.1864424883309095,
+   "monat": -5.695890342284848,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 26727.076171875,
+   "wert": 26061.083984375,
    "waehrung": "USD",
-   "datum": "2026-12-09",
-   "tag": 0.13373348006258112,
-   "monat": -4.230221810832846,
+   "datum": "2026-12-10",
+   "tag": -2.947052427513819,
+   "monat": -6.055001082848166,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25975.259765625,
+   "wert": 25605.05078125,
    "waehrung": "EUR",
-   "datum": "2026-12-09",
-   "tag": 0.8395885447457951,
-   "monat": -1.1113853197768364,
+   "datum": "2026-12-10",
+   "tag": -1.4252368896996548,
+   "monat": -2.817724142235667,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6380.16015625,
+   "wert": 6357.8701171875,
    "waehrung": "EUR",
-   "datum": "2026-12-09",
-   "tag": 1.3158076339452984,
-   "monat": -2.777918734325613,
+   "datum": "2026-12-10",
+   "tag": -0.34936488295932433,
+   "monat": -4.400834458734693,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3499.2646610035613,
+   "wert": 3447.3515409085676,
    "waehrung": "EUR",
-   "datum": "2026-12-09",
-   "tag": -0.04734261108620963,
-   "monat": -4.543087726080996
+   "datum": "2026-12-10",
+   "tag": -1.343615436465384,
+   "monat": -4.496847748081622
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Hoher Zeitdruck, dicke Bretter: Wer zahlt für die Landwirtschaft in Europa, wenn Budgets knapper werden?",
-   "link": "https://www.derstandard.at/story/3000000353204/hoher-zeitdruck-dicke-bretter-wer-zahlt-fuer-die-landwirtschaft-in-europa-wenn-budgets-knapper-werden?ref=rss",
-   "zeit": "2026-12-09T15:37:06.000Z",
+   "titel": "Wie oft werden die Notenbanken die Zinsen noch erhöhen?",
+   "link": "https://www.derstandard.at/story/3000000353459/wie-oft-werden-die-notenbanken-die-zinsen-noch-erhoehen?ref=rss",
+   "zeit": "2026-12-10T13:31:10.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Trump soll Fed zu Zinssenkung gedrängt haben – an der Börse rechnet niemand damit",
-   "link": "https://www.derstandard.at/story/3000000353222/trump-soll-fed-zu-zinssenkung-gedraengt-haben-an-der-boerse-rechnet-niemand-damit?ref=rss",
-   "zeit": "2026-12-09T14:30:56.000Z",
+   "titel": "Post übernimmt 90 Prozent an Seven Senders für 100 Millionen Euro",
+   "link": "https://www.derstandard.at/story/3000000353617/post-uebernimmt-90-prozent-an-seven-senders-fuer-100-millionen-euro?ref=rss",
+   "zeit": "2026-12-10T17:22:21.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Konten für digitalen Euro laut EZB-Chefin auf 3000 Euro begrenzt",
-   "link": "https://www.derstandard.at/story/3000000353317/konten-f252r-digitalen-euro-laut-ezb-chefin-auf-3000-euro-begrenzt?ref=rss",
-   "zeit": "2026-12-09T12:35:05.000Z",
+   "titel": "EU macht Weg frei: Grundsätzliches Regelwerk für digitalen Euro steht",
+   "link": "https://www.derstandard.at/story/3000000353397/eu-macht-weg-frei-grundsaetzliches-regelwerk-fuer-digitalen-euro-steht?ref=rss",
+   "zeit": "2026-12-10T04:46:36.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "DIW erwartet weniger Wachstum für Deutschland",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
-   "zeit": "2026-12-09T12:36:58.000Z",
+   "titel": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
+   "zeit": "2026-12-10T18:37:29.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Marktbericht: DAX auf Klettertour",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
-   "zeit": "2026-12-09T17:06:50.000Z",
+   "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
+   "zeit": "2026-12-10T06:36:19.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
-   "zeit": "2026-12-08T12:38:02.000Z",
+   "titel": "Kampf gegen Inflation: Fed hebt Leitzins an",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
+   "zeit": "2026-12-09T20:41:45.000Z",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "zeit": "2026-12-09T17:30:00.000Z",
+   "quelle": "EZB"
   },
   {
    "titel": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
    "zeit": "2026-12-04T08:15:00.000Z",
-   "quelle": "EZB"
-  },
-  {
-   "titel": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "zeit": "2026-12-02T15:00:00.000Z",
    "quelle": "EZB"
   }
  ],
