@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-10T19:04:33.034Z",
+ "stand": "2026-12-11T20:18:53.510Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-10"
+  "datum": "2026-12-11"
  },
  "eurusd": {
-  "wert": 1.0855,
-  "datum": "2026-12-10",
-  "vortag": 1.088,
-  "erster": 1.1165,
-  "monat": -2.7765338110165794
+  "wert": 1.082,
+  "datum": "2026-12-11",
+  "vortag": 1.0855,
+  "erster": 1.1193,
+  "monat": -3.332439917805763
  },
  "inflation": {
   "at": {
@@ -28,81 +28,87 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 192.4250030517578,
+   "wert": 192.16000366210938,
    "waehrung": "USD",
-   "datum": "2026-12-10",
-   "tag": -2.6534098071396173,
-   "monat": -5.609240422033579,
+   "datum": "2026-12-11",
+   "tag": 0.21904566439594486,
+   "monat": -6.709385548153001,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 57.119998931884766,
+   "wert": 57.25,
    "waehrung": "USD",
-   "datum": "2026-12-10",
-   "tag": -3.1864424883309095,
-   "monat": -5.695890342284848,
+   "datum": "2026-12-11",
+   "tag": 0.43859649122806044,
+   "monat": -7.720826635785083,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 26061.083984375,
+   "wert": 26275.5625,
    "waehrung": "USD",
-   "datum": "2026-12-10",
-   "tag": -2.947052427513819,
-   "monat": -6.055001082848166,
+   "datum": "2026-12-11",
+   "tag": 1.1371901636625603,
+   "monat": -7.396451007515614,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25605.05078125,
+   "wert": 25315.599609375,
    "waehrung": "EUR",
-   "datum": "2026-12-10",
-   "tag": -1.4252368896996548,
-   "monat": -2.817724142235667,
+   "datum": "2026-12-11",
+   "tag": -1.1304456075789449,
+   "monat": -5.052625610764306,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6357.8701171875,
+   "wert": 6198.490234375,
    "waehrung": "EUR",
-   "datum": "2026-12-10",
-   "tag": -0.34936488295932433,
-   "monat": -4.400834458734693,
+   "datum": "2026-12-11",
+   "tag": -2.5068124997024044,
+   "monat": -8.018576692619794,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3447.3515409085676,
+   "wert": 3457.6709345396253,
    "waehrung": "EUR",
-   "datum": "2026-12-10",
-   "tag": -1.343615436465384,
-   "monat": -4.496847748081622
+   "datum": "2026-12-11",
+   "tag": 0.20027098395134502,
+   "monat": -3.257815847264023
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Wie oft werden die Notenbanken die Zinsen noch erhöhen?",
-   "link": "https://www.derstandard.at/story/3000000353459/wie-oft-werden-die-notenbanken-die-zinsen-noch-erhoehen?ref=rss",
-   "zeit": "2026-12-10T13:31:10.000Z",
+   "titel": "Wiener Aktienmarkt am Freitag schwer belastet, ATX geht tiefrot ins Wochenende",
+   "link": "https://www.derstandard.at/story/3000000353825/wiener-aktienmarkt-am-freitag-schwer-belastet-atx-geht-tiefrot-ins-wochenende?ref=rss",
+   "zeit": "2026-12-11T17:14:23.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Post übernimmt 90 Prozent an Seven Senders für 100 Millionen Euro",
-   "link": "https://www.derstandard.at/story/3000000353617/post-uebernimmt-90-prozent-an-seven-senders-fuer-100-millionen-euro?ref=rss",
-   "zeit": "2026-12-10T17:22:21.000Z",
+   "titel": "Schon wieder Kursrutsch an der Wall Street: Trump wirft Fed \"wahnsinnige\" Zinspolitik vor",
+   "link": "https://www.derstandard.at/story/3000000353669/schon-wieder-kursrutsch-an-der-wall-street-trump-wirft-fed-wahnsinnige-zinspolitik-vor?ref=rss",
+   "zeit": "2026-12-11T08:47:35.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "EU macht Weg frei: Grundsätzliches Regelwerk für digitalen Euro steht",
-   "link": "https://www.derstandard.at/story/3000000353397/eu-macht-weg-frei-grundsaetzliches-regelwerk-fuer-digitalen-euro-steht?ref=rss",
-   "zeit": "2026-12-10T04:46:36.000Z",
+   "titel": "Nationalbankgouverneur Kocher: \"Es wird immer Bargeld geben\"",
+   "link": "https://www.derstandard.at/story/3000000353739/nationalbankgouverneur-kocher-es-wird-immer-bargeld-geben?ref=rss",
+   "zeit": "2026-12-11T10:57:35.000Z",
    "quelle": "derStandard"
+  },
+  {
+   "titel": "Wo die Energiewende gerade in Fahrt kommt",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+   "zeit": "2026-12-06T13:51:20.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
@@ -114,12 +120,6 @@
    "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
    "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
    "zeit": "2026-12-10T06:36:19.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Kampf gegen Inflation: Fed hebt Leitzins an",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
-   "zeit": "2026-12-09T20:41:45.000Z",
    "quelle": "tagesschau"
   },
   {
