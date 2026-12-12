@@ -1,9 +1,9 @@
 {
  "v": 1,
- "stand": "2026-12-11T20:18:53.510Z",
+ "stand": "2026-12-12T19:06:56.833Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-11"
+  "datum": "2026-12-12"
  },
  "eurusd": {
   "wert": 1.082,
@@ -32,27 +32,27 @@
    "waehrung": "USD",
    "datum": "2026-12-11",
    "tag": 0.21904566439594486,
-   "monat": -6.709385548153001,
+   "monat": -6.313683832922101,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 57.25,
+   "wert": 57.29999923706055,
    "waehrung": "USD",
    "datum": "2026-12-11",
-   "tag": 0.43859649122806044,
-   "monat": -7.720826635785083,
+   "tag": 0.5263144509834117,
+   "monat": -6.28066763317312,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 26275.5625,
+   "wert": 26312.849609375,
    "waehrung": "USD",
    "datum": "2026-12-11",
-   "tag": 1.1371901636625603,
-   "monat": -7.396451007515614,
+   "tag": 1.2807118664429407,
+   "monat": -6.9862017327318,
    "veraltet": false
   },
   {
@@ -78,31 +78,37 @@
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3457.6709345396253,
+   "wert": 3459.9814705839876,
    "waehrung": "EUR",
    "datum": "2026-12-11",
-   "tag": 0.20027098395134502,
-   "monat": -3.257815847264023
+   "tag": 0.26722829196195175,
+   "monat": -0.32282677388714154
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Wiener Aktienmarkt am Freitag schwer belastet, ATX geht tiefrot ins Wochenende",
-   "link": "https://www.derstandard.at/story/3000000353825/wiener-aktienmarkt-am-freitag-schwer-belastet-atx-geht-tiefrot-ins-wochenende?ref=rss",
-   "zeit": "2026-12-11T17:14:23.000Z",
+   "titel": "Ein Kursrutsch folgt auf den anderen: Warum hat der Wind an der Börse gedreht?",
+   "link": "https://www.derstandard.at/story/3000000353673/ein-kursrutsch-folgt-auf-den-anderen-warum-hat-der-wind-an-der-boerse-gedreht?ref=rss",
+   "zeit": "2026-12-12T05:00:00.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Schon wieder Kursrutsch an der Wall Street: Trump wirft Fed \"wahnsinnige\" Zinspolitik vor",
-   "link": "https://www.derstandard.at/story/3000000353669/schon-wieder-kursrutsch-an-der-wall-street-trump-wirft-fed-wahnsinnige-zinspolitik-vor?ref=rss",
-   "zeit": "2026-12-11T08:47:35.000Z",
+   "titel": "Anthropic und vier weitere Werte rücken in Aktienindex Nasdaq 100 auf",
+   "link": "https://www.derstandard.at/story/3000000353847/anthropic-und-vier-weitere-werte-r252cken-in-den-nasdaq-100-auf?ref=rss",
+   "zeit": "2026-12-12T07:59:46.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Nationalbankgouverneur Kocher: \"Es wird immer Bargeld geben\"",
-   "link": "https://www.derstandard.at/story/3000000353739/nationalbankgouverneur-kocher-es-wird-immer-bargeld-geben?ref=rss",
-   "zeit": "2026-12-11T10:57:35.000Z",
+   "titel": "Fast doppelt so viel Windkraft und ein Preisdeckel für den Krisenfall: Was die Energienovellen ändern",
+   "link": "https://www.derstandard.at/story/3000000353460/fast-doppelt-so-viel-windkraft-und-ein-preisdeckel-fuer-den-krisenfall-was-die-energienovellen-aendern?ref=rss",
+   "zeit": "2026-12-11T04:00:00.000Z",
    "quelle": "derStandard"
+  },
+  {
+   "titel": "Was der digitale Euro bringen soll",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+   "zeit": "2026-12-12T06:48:12.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Wo die Energiewende gerade in Fahrt kommt",
@@ -114,12 +120,6 @@
    "titel": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
    "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
    "zeit": "2026-12-10T18:37:29.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-   "zeit": "2026-12-10T06:36:19.000Z",
    "quelle": "tagesschau"
   },
   {
