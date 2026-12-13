@@ -1,9 +1,9 @@
 {
  "v": 1,
- "stand": "2026-12-12T19:06:56.833Z",
+ "stand": "2026-12-13T18:41:06.924Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-12"
+  "datum": "2026-12-13"
  },
  "eurusd": {
   "wert": 1.082,
@@ -82,7 +82,7 @@
    "waehrung": "EUR",
    "datum": "2026-12-11",
    "tag": 0.26722829196195175,
-   "monat": -0.32282677388714154
+   "monat": -0.3484751211515813
   }
  ],
  "schlagzeilen": [
@@ -93,15 +93,15 @@
    "quelle": "derStandard"
   },
   {
-   "titel": "Anthropic und vier weitere Werte rücken in Aktienindex Nasdaq 100 auf",
-   "link": "https://www.derstandard.at/story/3000000353847/anthropic-und-vier-weitere-werte-r252cken-in-den-nasdaq-100-auf?ref=rss",
-   "zeit": "2026-12-12T07:59:46.000Z",
+   "titel": "Wirtschaftsexperte Truger: \"Das größte Konjunkturrisiko sitzt im Weißen Haus\"",
+   "link": "https://www.derstandard.at/story/3000000353381/wirtschaftsexperte-truger-das-groesste-konjunkturrisiko-sitzt-im-weissen-haus?ref=rss",
+   "zeit": "2026-12-13T05:00:00.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Fast doppelt so viel Windkraft und ein Preisdeckel für den Krisenfall: Was die Energienovellen ändern",
-   "link": "https://www.derstandard.at/story/3000000353460/fast-doppelt-so-viel-windkraft-und-ein-preisdeckel-fuer-den-krisenfall-was-die-energienovellen-aendern?ref=rss",
-   "zeit": "2026-12-11T04:00:00.000Z",
+   "titel": "Wie oft werden die Notenbanken die Zinsen noch erhöhen?",
+   "link": "https://www.derstandard.at/story/3000000353459/wie-oft-werden-die-notenbanken-die-zinsen-noch-erhoehen?ref=rss",
+   "zeit": "2026-12-10T13:31:10.000Z",
    "quelle": "derStandard"
   },
   {
