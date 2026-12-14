@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-13T18:41:06.924Z",
+ "stand": "2026-12-14T20:14:23.787Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-13"
+  "datum": "2026-12-14"
  },
  "eurusd": {
-  "wert": 1.082,
-  "datum": "2026-12-11",
-  "vortag": 1.0855,
-  "erster": 1.1193,
-  "monat": -3.332439917805763
+  "wert": 1.0754,
+  "datum": "2026-12-14",
+  "vortag": 1.082,
+  "erster": 1.1214,
+  "monat": -4.1020153379704
  },
  "inflation": {
   "at": {
@@ -28,110 +28,110 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 192.16000366210938,
+   "wert": 190.82000732421875,
    "waehrung": "USD",
-   "datum": "2026-12-11",
-   "tag": 0.21904566439594486,
-   "monat": -6.313683832922101,
+   "datum": "2026-12-14",
+   "tag": -0.6973336346552395,
+   "monat": -4.998503064634264,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 57.29999923706055,
+   "wert": 56.70000076293945,
    "waehrung": "USD",
-   "datum": "2026-12-11",
-   "tag": 0.5263144509834117,
-   "monat": -6.28066763317312,
+   "datum": "2026-12-14",
+   "tag": -1.047117769825423,
+   "monat": -3.7187954651158317,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 26312.849609375,
+   "wert": 26115.013671875,
    "waehrung": "USD",
-   "datum": "2026-12-11",
-   "tag": 1.2807118664429407,
-   "monat": -6.9862017327318,
+   "datum": "2026-12-14",
+   "tag": -0.7518605564845848,
+   "monat": -3.978860664472472,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25315.599609375,
+   "wert": 25358.3203125,
    "waehrung": "EUR",
-   "datum": "2026-12-11",
-   "tag": -1.1304456075789449,
-   "monat": -5.052625610764306,
+   "datum": "2026-12-14",
+   "tag": 0.16875248378149799,
+   "monat": -4.663096622066565,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6198.490234375,
+   "wert": 6174.27001953125,
    "waehrung": "EUR",
-   "datum": "2026-12-11",
-   "tag": -2.5068124997024044,
-   "monat": -8.018576692619794,
+   "datum": "2026-12-14",
+   "tag": -0.3907437767576294,
+   "monat": -6.889060998763519,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3459.9814705839876,
+   "wert": 3428.8635878219734,
    "waehrung": "EUR",
-   "datum": "2026-12-11",
-   "tag": 0.26722829196195175,
-   "monat": -0.3484751211515813
+   "datum": "2026-12-14",
+   "tag": -0.899365589861445,
+   "monat": -0.20431800198388306
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Ein Kursrutsch folgt auf den anderen: Warum hat der Wind an der Börse gedreht?",
-   "link": "https://www.derstandard.at/story/3000000353673/ein-kursrutsch-folgt-auf-den-anderen-warum-hat-der-wind-an-der-boerse-gedreht?ref=rss",
-   "zeit": "2026-12-12T05:00:00.000Z",
+   "titel": "Vögel statt Menschen: EZB hat neue Euro-Banknoten vorgestellt",
+   "link": "https://www.derstandard.at/story/3000000354074/heute-werden-die-neuen-euro-banknoten-praesentiert-diese-designs-stehen-zur-auswahl?ref=rss",
+   "zeit": "2026-12-14T11:19:27.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Wirtschaftsexperte Truger: \"Das größte Konjunkturrisiko sitzt im Weißen Haus\"",
-   "link": "https://www.derstandard.at/story/3000000353381/wirtschaftsexperte-truger-das-groesste-konjunkturrisiko-sitzt-im-weissen-haus?ref=rss",
-   "zeit": "2026-12-13T05:00:00.000Z",
+   "titel": "EU-Abgeordnete stimmen für strengere \"Made in Europe\"-Vorgaben",
+   "link": "https://www.derstandard.at/story/3000000354180/eu-abgeordnete-stimmen-f252r-strengere-made-in-europe-vorgaben?ref=rss",
+   "zeit": "2026-12-14T19:36:41.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Wie oft werden die Notenbanken die Zinsen noch erhöhen?",
-   "link": "https://www.derstandard.at/story/3000000353459/wie-oft-werden-die-notenbanken-die-zinsen-noch-erhoehen?ref=rss",
-   "zeit": "2026-12-10T13:31:10.000Z",
+   "titel": "Uniqa übernimmt türkischen Kfz-Versicherer für 734 Millionen Euro",
+   "link": "https://www.derstandard.at/story/3000000354178/-uniqa-252bernimmt-t252rkischen-kfz-versicherer-f252r-734-mio-euro?ref=rss",
+   "zeit": "2026-12-14T18:33:23.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Was der digitale Euro bringen soll",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
-   "zeit": "2026-12-12T06:48:12.000Z",
+   "titel": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+   "link": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+   "zeit": "2026-12-14T19:15:41.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Wo die Energiewende gerade in Fahrt kommt",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
-   "zeit": "2026-12-06T13:51:20.000Z",
+   "titel": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+   "zeit": "2026-12-14T19:15:41.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
-   "zeit": "2026-12-10T18:37:29.000Z",
+   "titel": "Ifo Institut senkt Wachstumsprognose für Deutschland",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
+   "zeit": "2026-12-14T11:17:30.000Z",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "ECB selects design for new euro banknotes",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "zeit": "2026-12-14T16:40:00.000Z",
+   "quelle": "EZB"
   },
   {
    "titel": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "zeit": "2026-12-09T17:30:00.000Z",
-   "quelle": "EZB"
-  },
-  {
-   "titel": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "zeit": "2026-12-04T08:15:00.000Z",
    "quelle": "EZB"
   }
  ],
