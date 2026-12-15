@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-14T20:14:23.787Z",
+ "stand": "2026-12-15T23:57:13.947Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-14"
+  "datum": "2026-12-15"
  },
  "eurusd": {
-  "wert": 1.0754,
-  "datum": "2026-12-14",
-  "vortag": 1.082,
-  "erster": 1.1214,
-  "monat": -4.1020153379704
+  "wert": 1.0733,
+  "datum": "2026-12-15",
+  "vortag": 1.0754,
+  "erster": 1.1127,
+  "monat": -3.5409364608609772
  },
  "inflation": {
   "at": {
@@ -28,31 +28,31 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 190.82000732421875,
+   "wert": 186.8000030517578,
    "waehrung": "USD",
-   "datum": "2026-12-14",
-   "tag": -0.6973336346552395,
-   "monat": -4.998503064634264,
+   "datum": "2026-12-15",
+   "tag": -1.6635099760073269,
+   "monat": -6.9998991914118065,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 56.70000076293945,
+   "wert": 54.790000915527344,
    "waehrung": "USD",
-   "datum": "2026-12-14",
-   "tag": -1.047117769825423,
-   "monat": -3.7187954651158317,
+   "datum": "2026-12-15",
+   "tag": -2.957843067703103,
+   "monat": -6.962130271038491,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 26115.013671875,
+   "wert": 25728.478515625,
    "waehrung": "USD",
-   "datum": "2026-12-14",
-   "tag": -0.7518605564845848,
-   "monat": -3.978860664472472,
+   "datum": "2026-12-15",
+   "tag": -0.8598779204251339,
+   "monat": -5.400094693399415,
    "veraltet": false
   },
   {
@@ -78,14 +78,26 @@
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3428.8635878219734,
+   "wert": 3464.734884162746,
    "waehrung": "EUR",
-   "datum": "2026-12-14",
-   "tag": -0.899365589861445,
-   "monat": -0.20431800198388306
+   "datum": "2026-12-15",
+   "tag": 0.9859007970937972,
+   "monat": 0.05737102537990424
   }
  ],
  "schlagzeilen": [
+  {
+   "titel": "Gehälter im Handel steigen um 2,9 Prozent und damit deutlich unter der Inflation",
+   "link": "https://www.derstandard.at/story/3000000354202/handels-kvgehaelter-steigen-um-29-prozent?ref=rss",
+   "zeit": "2026-12-15T14:19:09.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Abzocke mit Bank-Betrug: Institute sollen künftig für Schäden haften",
+   "link": "https://www.derstandard.at/story/3000000354214/abzocke-mit-bank-betrug-institute-sollen-kuenftig-fuer-schaeden-haften?ref=rss",
+   "zeit": "2026-12-15T13:29:37.000Z",
+   "quelle": "derStandard"
+  },
   {
    "titel": "Vögel statt Menschen: EZB hat neue Euro-Banknoten vorgestellt",
    "link": "https://www.derstandard.at/story/3000000354074/heute-werden-die-neuen-euro-banknoten-praesentiert-diese-designs-stehen-zur-auswahl?ref=rss",
@@ -93,33 +105,21 @@
    "quelle": "derStandard"
   },
   {
-   "titel": "EU-Abgeordnete stimmen für strengere \"Made in Europe\"-Vorgaben",
-   "link": "https://www.derstandard.at/story/3000000354180/eu-abgeordnete-stimmen-f252r-strengere-made-in-europe-vorgaben?ref=rss",
-   "zeit": "2026-12-14T19:36:41.000Z",
-   "quelle": "derStandard"
+   "titel": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
+   "zeit": "2026-12-15T15:18:13.000Z",
+   "quelle": "tagesschau"
   },
   {
-   "titel": "Uniqa übernimmt türkischen Kfz-Versicherer für 734 Millionen Euro",
-   "link": "https://www.derstandard.at/story/3000000354178/-uniqa-252bernimmt-t252rkischen-kfz-versicherer-f252r-734-mio-euro?ref=rss",
-   "zeit": "2026-12-14T18:33:23.000Z",
-   "quelle": "derStandard"
+   "titel": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
+   "zeit": "2026-12-15T07:49:24.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
    "link": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
    "zeit": "2026-12-14T19:15:41.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
-   "zeit": "2026-12-14T19:15:41.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Ifo Institut senkt Wachstumsprognose für Deutschland",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
-   "zeit": "2026-12-14T11:17:30.000Z",
    "quelle": "tagesschau"
   },
   {
