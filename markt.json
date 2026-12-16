@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-15T23:57:13.947Z",
+ "stand": "2026-12-16T14:59:03.311Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-15"
+  "datum": "2026-12-16"
  },
  "eurusd": {
-  "wert": 1.0733,
-  "datum": "2026-12-15",
-  "vortag": 1.0754,
-  "erster": 1.1127,
-  "monat": -3.5409364608609772
+  "wert": 1.0704,
+  "datum": "2026-12-16",
+  "vortag": 1.0733,
+  "erster": 1.1081,
+  "monat": -3.4022200162440286
  },
  "inflation": {
   "at": {
@@ -28,98 +28,98 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 186.8000030517578,
+   "wert": 186.36000061035156,
    "waehrung": "USD",
-   "datum": "2026-12-15",
-   "tag": -1.6635099760073269,
-   "monat": -6.9998991914118065,
+   "datum": "2026-12-16",
+   "tag": -0.2355473416584153,
+   "monat": -7.218958456606083,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 54.790000915527344,
+   "wert": 55.23500061035156,
    "waehrung": "USD",
-   "datum": "2026-12-15",
-   "tag": -2.957843067703103,
-   "monat": -6.962130271038491,
+   "datum": "2026-12-16",
+   "tag": 0.8121914352772208,
+   "monat": -6.2064846615354945,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 25728.478515625,
+   "wert": 25929.392578125,
    "waehrung": "USD",
-   "datum": "2026-12-15",
-   "tag": -0.8598779204251339,
-   "monat": -5.400094693399415,
+   "datum": "2026-12-16",
+   "tag": 0.7808938021778289,
+   "monat": -4.661362658556323,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25358.3203125,
+   "wert": 24881.73046875,
    "waehrung": "EUR",
-   "datum": "2026-12-14",
-   "tag": 0.16875248378149799,
-   "monat": -4.663096622066565,
+   "datum": "2026-12-16",
+   "tag": -1.0342910119225501,
+   "monat": -6.454879331826757,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6174.27001953125,
+   "wert": 6032.93994140625,
    "waehrung": "EUR",
-   "datum": "2026-12-14",
-   "tag": -0.3907437767576294,
-   "monat": -6.889060998763519,
+   "datum": "2026-12-16",
+   "tag": -0.8151239612166683,
+   "monat": -9.02038603665616,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3464.734884162746,
+   "wert": 3422.3655164687266,
    "waehrung": "EUR",
-   "datum": "2026-12-15",
-   "tag": 0.9859007970937972,
-   "monat": 0.05737102537990424
+   "datum": "2026-12-16",
+   "tag": -1.735512349469781,
+   "monat": -1.5747929198288046
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Gehälter im Handel steigen um 2,9 Prozent und damit deutlich unter der Inflation",
-   "link": "https://www.derstandard.at/story/3000000354202/handels-kvgehaelter-steigen-um-29-prozent?ref=rss",
-   "zeit": "2026-12-15T14:19:09.000Z",
+   "titel": "Staatsschulden in Osteuropa nehmen bedrohliche Ausmaße an",
+   "link": "https://www.derstandard.at/story/3000000354534/staatsschulden-in-osteuropa-nehmen-bedrohliche-ausmasse-an?ref=rss",
+   "zeit": "2026-12-16T13:22:44.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Abzocke mit Bank-Betrug: Institute sollen künftig für Schäden haften",
-   "link": "https://www.derstandard.at/story/3000000354214/abzocke-mit-bank-betrug-institute-sollen-kuenftig-fuer-schaeden-haften?ref=rss",
-   "zeit": "2026-12-15T13:29:37.000Z",
+   "titel": "Ohne Wachstum kein fairer Lohn – Zeche im Handel zahlen Frauen",
+   "link": "https://www.derstandard.at/story/3000000354505/ohne-wachstum-kein-fairer-lohn-zeche-im-handel-zahlen-frauen?ref=rss",
+   "zeit": "2026-12-16T12:59:10.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Vögel statt Menschen: EZB hat neue Euro-Banknoten vorgestellt",
-   "link": "https://www.derstandard.at/story/3000000354074/heute-werden-die-neuen-euro-banknoten-praesentiert-diese-designs-stehen-zur-auswahl?ref=rss",
-   "zeit": "2026-12-14T11:19:27.000Z",
+   "titel": "\"Unlautere Handelspraktiken\": MPreis muss 110.000 Euro Strafe zahlen",
+   "link": "https://www.derstandard.at/story/3000000354596/unlautere-handelspraktiken-mpreis-muss-110000-euro-strafe-zahlen?ref=rss",
+   "zeit": "2026-12-16T13:48:06.000Z",
    "quelle": "derStandard"
+  },
+  {
+   "titel": "Sparen fürs Alter: Das bietet der ETF-Markt",
+   "link": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
+   "zeit": "2026-12-16T07:31:18.000Z",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Marktbericht: EZB vor weiterer Zinserhöhung",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
+   "zeit": "2026-12-16T13:04:58.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
    "link": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
    "zeit": "2026-12-15T15:18:13.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
-   "zeit": "2026-12-15T07:49:24.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-   "link": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-   "zeit": "2026-12-14T19:15:41.000Z",
    "quelle": "tagesschau"
   },
   {
