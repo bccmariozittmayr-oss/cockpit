@@ -1,9 +1,9 @@
 {
  "v": 1,
- "stand": "2026-12-16T14:59:03.311Z",
+ "stand": "2026-12-17T10:42:22.326Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-16"
+  "datum": "2026-12-17"
  },
  "eurusd": {
   "wert": 1.0704,
@@ -14,7 +14,7 @@
  },
  "inflation": {
   "at": {
-   "wert": 3.1,
+   "wert": 3,
    "monat": "2026-11",
    "vorher": 3.5
   },
@@ -28,98 +28,98 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 186.36000061035156,
+   "wert": 188.05999755859375,
    "waehrung": "USD",
    "datum": "2026-12-16",
-   "tag": -0.2355473416584153,
-   "monat": -7.218958456606083,
+   "tag": 0.6745152495992279,
+   "monat": -5.369092939333619,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 55.23500061035156,
+   "wert": 55.849998474121094,
    "waehrung": "USD",
    "datum": "2026-12-16",
-   "tag": 0.8121914352772208,
-   "monat": -6.2064846615354945,
+   "tag": 1.934655121156137,
+   "monat": -4.153083858986218,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 25929.392578125,
+   "wert": 26252.6796875,
    "waehrung": "USD",
    "datum": "2026-12-16",
-   "tag": 0.7808938021778289,
-   "monat": -4.661362658556323,
+   "tag": 2.0374278200638196,
+   "monat": -2.774260174260801,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 24881.73046875,
+   "wert": 25104.349609375,
    "waehrung": "EUR",
-   "datum": "2026-12-16",
-   "tag": -1.0342910119225501,
-   "monat": -6.454879331826757,
+   "datum": "2026-12-17",
+   "tag": 1.131919149081817,
+   "monat": -3.6130013215371126,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6032.93994140625,
+   "wert": 6140.10986328125,
    "waehrung": "EUR",
-   "datum": "2026-12-16",
-   "tag": -0.8151239612166683,
-   "monat": -9.02038603665616,
+   "datum": "2026-12-17",
+   "tag": 1.6259824224669206,
+   "monat": -5.8536806318275065,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3422.3655164687266,
+   "wert": 3452.0740822648077,
    "waehrung": "EUR",
-   "datum": "2026-12-16",
-   "tag": -1.735512349469781,
-   "monat": -1.5747929198288046
+   "datum": "2026-12-17",
+   "tag": 1.822333263077991,
+   "monat": -1.008142981897897
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Staatsschulden in Osteuropa nehmen bedrohliche Ausmaße an",
-   "link": "https://www.derstandard.at/story/3000000354534/staatsschulden-in-osteuropa-nehmen-bedrohliche-ausmasse-an?ref=rss",
-   "zeit": "2026-12-16T13:22:44.000Z",
+   "titel": "Inflation bei 3,1 Prozent: Teure Treibstoffe bescheren Ölkonzernen üppige Gewinne",
+   "link": "https://www.derstandard.at/story/3000000354529/inflation-bei-31-prozent-teure-treibstoffe-bescheren-oelkonzernen-ueppige-gewinne?ref=rss",
+   "zeit": "2026-12-17T08:05:25.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Ohne Wachstum kein fairer Lohn – Zeche im Handel zahlen Frauen",
-   "link": "https://www.derstandard.at/story/3000000354505/ohne-wachstum-kein-fairer-lohn-zeche-im-handel-zahlen-frauen?ref=rss",
-   "zeit": "2026-12-16T12:59:10.000Z",
+   "titel": "Kollektivvertragsabschluss für Matrosen und Co in Inflationshöhe",
+   "link": "https://www.derstandard.at/story/3000000354766/binnenschifffahrt-matrosen-und-co-bekommen-kv-plus-in-inflationsh246he?ref=rss",
+   "zeit": "2026-12-17T10:32:53.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "\"Unlautere Handelspraktiken\": MPreis muss 110.000 Euro Strafe zahlen",
-   "link": "https://www.derstandard.at/story/3000000354596/unlautere-handelspraktiken-mpreis-muss-110000-euro-strafe-zahlen?ref=rss",
-   "zeit": "2026-12-16T13:48:06.000Z",
+   "titel": "EVN steigerte Konzernergebnis um 7,3 Prozent auf 468,4 Millionen Euro",
+   "link": "https://www.derstandard.at/story/3000000354676/evn-steigerte-konzernergebnis-um-73-prozent-auf-4684-millionen-euro?ref=rss",
+   "zeit": "2026-12-17T07:06:14.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Sparen fürs Alter: Das bietet der ETF-Markt",
-   "link": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
-   "zeit": "2026-12-16T07:31:18.000Z",
+   "titel": "Datenschutz-Verstöße: Google muss 400 Millionen Euro Strafe zahlen",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-eu-strafe-datenschutz-100.html",
+   "zeit": "2026-09-21T13:49:08.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Marktbericht: EZB vor weiterer Zinserhöhung",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
-   "zeit": "2026-12-16T13:04:58.000Z",
+   "titel": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+   "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+   "zeit": "2026-12-17T05:00:28.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
-   "zeit": "2026-12-15T15:18:13.000Z",
+   "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+   "zeit": "2026-12-16T23:29:23.000Z",
    "quelle": "tagesschau"
   },
   {
