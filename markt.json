@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-17T10:42:22.326Z",
+ "stand": "2026-12-18T10:12:12.125Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-17"
+  "datum": "2026-12-18"
  },
  "eurusd": {
-  "wert": 1.0704,
-  "datum": "2026-12-16",
-  "vortag": 1.0733,
-  "erster": 1.1081,
-  "monat": -3.4022200162440286
+  "wert": 1.0711,
+  "datum": "2026-12-17",
+  "vortag": 1.0704,
+  "erster": 1.1052,
+  "monat": -3.085414404632647
  },
  "inflation": {
   "at": {
@@ -28,119 +28,114 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 188.05999755859375,
+   "wert": 193.52000427246094,
    "waehrung": "USD",
-   "datum": "2026-12-16",
-   "tag": 0.6745152495992279,
-   "monat": -5.369092939333619,
+   "datum": "2026-12-17",
+   "tag": 2.9033323326328464,
+   "monat": -2.124214506530364,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 55.849998474121094,
+   "wert": 57.529998779296875,
    "waehrung": "USD",
-   "datum": "2026-12-16",
-   "tag": 1.934655121156137,
-   "monat": -4.153083858986218,
+   "datum": "2026-12-17",
+   "tag": 3.0080579249330386,
+   "monat": -0.6047033212844388,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 26252.6796875,
+   "wert": 27406.2890625,
    "waehrung": "USD",
-   "datum": "2026-12-16",
-   "tag": 2.0374278200638196,
-   "monat": -2.774260174260801,
+   "datum": "2026-12-17",
+   "tag": 4.3942538008768794,
+   "monat": 1.0695770706646845,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25104.349609375,
+   "wert": 25303.109375,
    "waehrung": "EUR",
-   "datum": "2026-12-17",
-   "tag": 1.131919149081817,
-   "monat": -3.6130013215371126,
+   "datum": "2026-12-18",
+   "tag": 0.5068402211629852,
+   "monat": -1.6829608965045373,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6140.10986328125,
+   "wert": 6197.60009765625,
    "waehrung": "EUR",
-   "datum": "2026-12-17",
-   "tag": 1.6259824224669206,
-   "monat": -5.8536806318275065,
+   "datum": "2026-12-18",
+   "tag": 0.460842806103301,
+   "monat": -3.0825448270580313,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3452.0740822648077,
+   "wert": 3423.5832321912053,
    "waehrung": "EUR",
-   "datum": "2026-12-17",
-   "tag": 1.822333263077991,
-   "monat": -1.008142981897897
+   "datum": "2026-12-18",
+   "tag": -1.8742731239875465,
+   "monat": 1.11826310072487
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Inflation bei 3,1 Prozent: Teure Treibstoffe bescheren Ölkonzernen üppige Gewinne",
-   "link": "https://www.derstandard.at/story/3000000354529/inflation-bei-31-prozent-teure-treibstoffe-bescheren-oelkonzernen-ueppige-gewinne?ref=rss",
-   "zeit": "2026-12-17T08:05:25.000Z",
+   "titel": "Deutsche Bahn kann 100 Milliarden Euro in Schienen-Sanierung investieren",
+   "link": "https://www.derstandard.at/story/3000000354975/deutsche-bahn-kann-100-milliarden-euro-in-schienen-sanierung-investieren?ref=rss",
+   "zeit": "2026-12-18T09:17:44.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Kollektivvertragsabschluss für Matrosen und Co in Inflationshöhe",
-   "link": "https://www.derstandard.at/story/3000000354766/binnenschifffahrt-matrosen-und-co-bekommen-kv-plus-in-inflationsh246he?ref=rss",
-   "zeit": "2026-12-17T10:32:53.000Z",
+   "titel": "Elf Milliarden Euro bis 2033 für Österreichs Wasserinfrastruktur nötig",
+   "link": "https://www.derstandard.at/story/3000000354914/elf-mrd-euro-bis-2033-f252r-214sterreichs-wasserinfrastruktur-n246tig?ref=rss",
+   "zeit": "2026-12-18T05:43:39.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "EVN steigerte Konzernergebnis um 7,3 Prozent auf 468,4 Millionen Euro",
-   "link": "https://www.derstandard.at/story/3000000354676/evn-steigerte-konzernergebnis-um-73-prozent-auf-4684-millionen-euro?ref=rss",
-   "zeit": "2026-12-17T07:06:14.000Z",
+   "titel": "APG-Chef Christiner: \"Wir zahlen 1,2 Milliarden Euro mehr für Strom wegen fehlender Netze\"",
+   "link": "https://www.derstandard.at/story/3000000354272/apg-chef-christiner-wir-zahlen-12-milliarden-euro-mehr-fuer-strom-wegen-fehlender-netze?ref=rss",
+   "zeit": "2026-12-17T14:33:48.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Datenschutz-Verstöße: Google muss 400 Millionen Euro Strafe zahlen",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-eu-strafe-datenschutz-100.html",
-   "zeit": "2026-09-21T13:49:08.000Z",
+   "titel": "Börsenskandale: Was können die Anleger daraus lernen?",
+   "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+   "zeit": "2026-12-18T05:08:12.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-   "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-   "zeit": "2026-12-17T05:00:28.000Z",
+   "titel": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
+   "link": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
+   "zeit": "2026-12-18T08:13:42.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-   "zeit": "2026-12-16T23:29:23.000Z",
+   "titel": "So schlagen Tages- und Festgeld die Inflation",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
+   "zeit": "2026-12-17T13:36:49.000Z",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "zeit": "2026-12-17T14:00:00.000Z",
+   "quelle": "EZB"
   },
   {
    "titel": "ECB selects design for new euro banknotes",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
    "zeit": "2026-12-14T16:40:00.000Z",
    "quelle": "EZB"
-  },
-  {
-   "titel": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "zeit": "2026-12-09T17:30:00.000Z",
-   "quelle": "EZB"
   }
  ],
- "termine": [
-  {
-   "datum": "2026-12-17",
-   "text": "EZB-Zinsentscheid"
-  }
- ],
+ "termine": [],
  "fehler": [],
  "quellen": [
   "EZB-Datenportal",
