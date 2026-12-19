@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-18T10:12:12.125Z",
+ "stand": "2026-12-19T09:45:24.526Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-18"
+  "datum": "2026-12-19"
  },
  "eurusd": {
-  "wert": 1.0711,
-  "datum": "2026-12-17",
-  "vortag": 1.0704,
-  "erster": 1.1052,
-  "monat": -3.085414404632647
+  "wert": 1.0704,
+  "datum": "2026-12-18",
+  "vortag": 1.0711,
+  "erster": 1.1014,
+  "monat": -2.8145996005084384
  },
  "inflation": {
   "at": {
@@ -28,74 +28,68 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 193.52000427246094,
+   "wert": 195.7100067138672,
    "waehrung": "USD",
-   "datum": "2026-12-17",
-   "tag": 2.9033323326328464,
-   "monat": -2.124214506530364,
+   "datum": "2026-12-18",
+   "tag": 1.131667214270471,
+   "monat": 0.9282672465389386,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 57.529998779296875,
+   "wert": 57.04999923706055,
    "waehrung": "USD",
-   "datum": "2026-12-17",
-   "tag": 3.0080579249330386,
-   "monat": -0.6047033212844388,
+   "datum": "2026-12-18",
+   "tag": -0.8343465190704391,
+   "monat": 0.5286330168467801,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 27406.2890625,
+   "wert": 27826.759765625,
    "waehrung": "USD",
-   "datum": "2026-12-17",
-   "tag": 4.3942538008768794,
-   "monat": 1.0695770706646845,
+   "datum": "2026-12-18",
+   "tag": 1.5342124654896372,
+   "monat": 4.939120097401961,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25303.109375,
+   "wert": 25464.880859375,
    "waehrung": "EUR",
    "datum": "2026-12-18",
-   "tag": 0.5068402211629852,
-   "monat": -1.6829608965045373,
+   "tag": 1.1494150324817376,
+   "monat": -1.0543862371845347,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6197.60009765625,
+   "wert": 6195.740234375,
    "waehrung": "EUR",
    "datum": "2026-12-18",
-   "tag": 0.460842806103301,
-   "monat": -3.0825448270580313,
+   "tag": 0.4306950989595215,
+   "monat": -3.111629184446063,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3423.5832321912053,
+   "wert": 3436.0051404556707,
    "waehrung": "EUR",
    "datum": "2026-12-18",
-   "tag": -1.8742731239875465,
-   "monat": 1.11826310072487
+   "tag": -1.4538368311042382,
+   "monat": 2.6839251579941825
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Deutsche Bahn kann 100 Milliarden Euro in Schienen-Sanierung investieren",
-   "link": "https://www.derstandard.at/story/3000000354975/deutsche-bahn-kann-100-milliarden-euro-in-schienen-sanierung-investieren?ref=rss",
-   "zeit": "2026-12-18T09:17:44.000Z",
-   "quelle": "derStandard"
-  },
-  {
-   "titel": "Elf Milliarden Euro bis 2033 für Österreichs Wasserinfrastruktur nötig",
-   "link": "https://www.derstandard.at/story/3000000354914/elf-mrd-euro-bis-2033-f252r-214sterreichs-wasserinfrastruktur-n246tig?ref=rss",
-   "zeit": "2026-12-18T05:43:39.000Z",
+   "titel": "EZB erhöht Zinsen: Lagarde macht Kredite noch einmal teurer",
+   "link": "https://www.derstandard.at/story/3000000354685/ezb-erhoeht-zinsen-lagarde-macht-kredite-noch-einmal-teurer?ref=rss",
+   "zeit": "2026-12-17T13:18:08.000Z",
    "quelle": "derStandard"
   },
   {
@@ -103,6 +97,18 @@
    "link": "https://www.derstandard.at/story/3000000354272/apg-chef-christiner-wir-zahlen-12-milliarden-euro-mehr-fuer-strom-wegen-fehlender-netze?ref=rss",
    "zeit": "2026-12-17T14:33:48.000Z",
    "quelle": "derStandard"
+  },
+  {
+   "titel": "Hohe Preise: Wer stabil beschäftigt ist, hat die Inflation gut weggesteckt. Alle anderen nicht",
+   "link": "https://www.derstandard.at/story/3000000354873/hohe-preise-wer-stabil-beschaeftigt-ist-hat-die-inflation-gut-weggesteckt-alle-anderen-nicht?ref=rss",
+   "zeit": "2026-12-17T15:32:27.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
+   "zeit": "2026-12-18T11:30:51.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Börsenskandale: Was können die Anleger daraus lernen?",
@@ -114,12 +120,6 @@
    "titel": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
    "link": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
    "zeit": "2026-12-18T08:13:42.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "So schlagen Tages- und Festgeld die Inflation",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
-   "zeit": "2026-12-17T13:36:49.000Z",
    "quelle": "tagesschau"
   },
   {
