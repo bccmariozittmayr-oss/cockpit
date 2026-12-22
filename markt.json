@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-21T11:23:33.272Z",
+ "stand": "2026-12-22T10:55:57.799Z",
  "zins": {
   "wert": 2.5,
-  "datum": "2026-12-21"
+  "datum": "2026-12-22"
  },
  "eurusd": {
-  "wert": 1.0704,
-  "datum": "2026-12-18",
-  "vortag": 1.0711,
-  "erster": 1.1014,
-  "monat": -2.8145996005084384
+  "wert": 1.0707,
+  "datum": "2026-12-21",
+  "vortag": 1.0704,
+  "erster": 1.0989,
+  "monat": -2.566202566202569
  },
  "inflation": {
   "at": {
@@ -28,98 +28,98 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 195.7100067138672,
+   "wert": 197.25,
    "waehrung": "USD",
-   "datum": "2026-12-18",
-   "tag": 1.131667214270471,
-   "monat": 0.9282672465389386,
+   "datum": "2026-12-21",
+   "tag": 0.786875087273553,
+   "monat": 1.0243277848911658,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 57.04999923706055,
+   "wert": 57.540000915527344,
    "waehrung": "USD",
-   "datum": "2026-12-18",
-   "tag": -0.8343465190704391,
-   "monat": 0.5286330168467801,
+   "datum": "2026-12-21",
+   "tag": 0.858898659105467,
+   "monat": -0.5014713926078662,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 27826.759765625,
+   "wert": 27897.919921875,
    "waehrung": "USD",
-   "datum": "2026-12-18",
-   "tag": 1.5342124654896372,
-   "monat": 4.939120097401961,
+   "datum": "2026-12-21",
+   "tag": 0.2557256283137521,
+   "monat": 4.306498253286484,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 25733.3203125,
+   "wert": 26019.16015625,
    "waehrung": "EUR",
-   "datum": "2026-12-21",
-   "tag": 1.0541555431081928,
-   "monat": 1.5631154760441968,
+   "datum": "2026-12-22",
+   "tag": 0.9004138399896,
+   "monat": 2.691255362615075,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6239.7900390625,
+   "wert": 6301.169921875,
    "waehrung": "EUR",
-   "datum": "2026-12-21",
-   "tag": 0.7109691985326405,
-   "monat": -1.6117875932098347,
+   "datum": "2026-12-22",
+   "tag": 0.7159098376610329,
+   "monat": -0.6439574402953507,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3423.2997466630463,
+   "wert": 3367.8901653124126,
    "waehrung": "EUR",
-   "datum": "2026-12-21",
-   "tag": -0.3046179610766919,
-   "monat": 3.2596385445081255
+   "datum": "2026-12-22",
+   "tag": -0.8501408241029518,
+   "monat": 1.357687507365024
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Inflation sinkt laut Nationalbank langsamer als bisher erwartet",
-   "link": "https://www.derstandard.at/story/3000000355301/oenb-hebt-bip-prognose-f252r-2026-auf-07-prozent-an?ref=rss",
-   "zeit": "2026-12-21T09:08:02.000Z",
+   "titel": "EZB gibt grünes Licht für Addiko-Übernahme durch RBI",
+   "link": "https://www.derstandard.at/story/3000000355517/ezb-gibt-gruenes-licht-fuer-addiko-uebernahme-durch-rbi?ref=rss",
+   "zeit": "2026-12-22T09:35:39.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Folgen einer alternden Bevölkerung: Gehen dem Wintertourismus die Skifahrer aus?",
-   "link": "https://www.derstandard.at/story/3000000355203/folgen-einer-alternden-bevoelkerung-gehen-dem-wintertourismus-die-skifahrer-aus?ref=rss",
-   "zeit": "2026-12-21T04:00:00.000Z",
+   "titel": "Warum Öl und Gas trotz Irankriegs deutlich günstiger geworden sind",
+   "link": "https://www.derstandard.at/story/3000000354935/warum-oel-und-gas-trotz-irankriegs-deutlich-guenstiger-geworden-sind?ref=rss",
+   "zeit": "2026-12-21T14:00:00.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Venedig darf Eintrittsgebühr für Tagestouristen auf 20 Euro erhöhen",
-   "link": "https://www.derstandard.at/story/3000000355227/venedig-kann-eintrittsgebuehr-fuer-tagestouristen-auf-20-euro-erhoehen?ref=rss",
-   "zeit": "2026-12-20T13:47:48.000Z",
+   "titel": "Bei Bitpanda wurden Token abgezogen, Cyberangriffe auf Banken nehmen zu",
+   "link": "https://www.derstandard.at/story/3000000355387/cyberangriffe-ezb-aufseherin-r228t-zu-bargeld-f252r-notfall?ref=rss",
+   "zeit": "2026-12-21T13:22:43.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Marktbericht: DAX setzt Erholung fort",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
-   "zeit": "2026-12-21T09:16:46.000Z",
+   "titel": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
+   "zeit": "2026-12-22T08:30:37.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-   "zeit": "2026-12-18T11:30:51.000Z",
+   "titel": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+   "zeit": "2026-12-21T14:53:47.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Börsenskandale: Was können die Anleger daraus lernen?",
-   "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
-   "zeit": "2026-12-18T05:08:12.000Z",
+   "titel": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "zeit": "2026-12-22T09:02:41.000Z",
    "quelle": "tagesschau"
   },
   {
