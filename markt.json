@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-23T11:04:01.676Z",
+ "stand": "2026-12-24T11:05:02.408Z",
  "zins": {
   "wert": 2.75,
-  "datum": "2026-12-23"
+  "datum": "2026-12-24"
  },
  "eurusd": {
-  "wert": 1.069,
-  "datum": "2026-12-22",
-  "vortag": 1.0707,
-  "erster": 1.0968,
-  "monat": -2.5346462436177997
+  "wert": 1.0678,
+  "datum": "2026-12-23",
+  "vortag": 1.069,
+  "erster": 1.0992,
+  "monat": -2.856622998544389
  },
  "inflation": {
   "at": {
@@ -28,81 +28,87 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 197.25,
+   "wert": 198.30999755859375,
    "waehrung": "USD",
-   "datum": "2026-12-21",
-   "tag": 0.786875087273553,
-   "monat": 1.0243277848911658,
+   "datum": "2026-12-23",
+   "tag": 0.746800065053721,
+   "monat": 1.9274260110281105,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 57.540000915527344,
+   "wert": 56.939998626708984,
    "waehrung": "USD",
-   "datum": "2026-12-21",
-   "tag": 0.858898659105467,
-   "monat": -0.5014713926078662,
+   "datum": "2026-12-23",
+   "tag": 0.44099489514224377,
+   "monat": 0.44099489514224377,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 27897.919921875,
+   "wert": 27865.0390625,
    "waehrung": "USD",
-   "datum": "2026-12-21",
-   "tag": 0.2557256283137521,
-   "monat": 4.306498253286484,
+   "datum": "2026-12-23",
+   "tag": 1.2233947940855305,
+   "monat": 6.297621269508125,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 26280.359375,
+   "wert": 26305.619140625,
    "waehrung": "EUR",
    "datum": "2026-12-23",
-   "tag": 1.9133254446797476,
-   "monat": 3.7221447346046155,
+   "tag": 1.4097549898187234,
+   "monat": 3.8218388456604524,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6350.580078125,
+   "wert": 6340.9501953125,
    "waehrung": "EUR",
    "datum": "2026-12-23",
-   "tag": 1.5056661692057105,
-   "monat": 0.1351355929228193,
+   "tag": 0.7678874079656284,
+   "monat": -0.016707169362040197,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3386.6230578373484,
+   "wert": 3430.136683996886,
    "waehrung": "EUR",
-   "datum": "2026-12-23",
-   "tag": 0.5199805656426415,
-   "monat": 1.726687549391226
+   "datum": "2026-12-24",
+   "tag": 1.3324494620903238,
+   "monat": 5.853795626553926
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Commerzbank-Chefin Bettina Orlopp: Die Klügere gibt nach",
-   "link": "https://www.derstandard.at/story/3000000355596/commerzbank-chefin-bettina-orlopp-die-kluegere-gibt-nach?ref=rss",
-   "zeit": "2026-12-23T07:00:00.000Z",
+   "titel": "Ohne diesen europäischen Konzern gibt es keine modernen KI-Chips. Die USA bringen ihn in Bedrängnis",
+   "link": "https://www.derstandard.at/story/3000000355754/ohne-diesen-europaeischen-konzern-gibt-es-keine-modernen-ki-chips-die-usa-bringen-ihn-in-bedraengnis?ref=rss",
+   "zeit": "2026-12-23T17:01:54.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Wiener-Börse-Finanzvorständin Herrmann legt Mandat vorzeitig nieder",
-   "link": "https://www.derstandard.at/story/3000000355727/wiener-boerse-finanzvorstaendin-herrmann-legt-mandat-vorzeitig-nieder?ref=rss",
-   "zeit": "2026-12-23T09:38:36.000Z",
+   "titel": "Gold hat seit Jänner ein Drittel an Wert eingebüßt – wird der Trend anhalten?",
+   "link": "https://www.derstandard.at/story/3000000355521/gold-hat-seit-jaenner-ein-drittel-an-wert-eingebuesst-wird-der-trend-anhalten?ref=rss",
+   "zeit": "2026-12-23T14:00:00.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Viktoria Gass wird neue CFO der Burgenland Energie",
-   "link": "https://www.derstandard.at/story/3000000355694/viktoria-gass-wird-neue-cfo-der-burgenland-energie?ref=rss",
-   "zeit": "2026-12-23T08:01:52.000Z",
+   "titel": "\"Ich war der Idiot\": Ex-Meinl-Bankchef Weinzierl belastet Julius Lindbergh Meinl V.",
+   "link": "https://www.derstandard.at/story/3000000355678/ich-war-der-idiot-ex-meinl-bankchef-weinzierl-belastet-julius-lindbergh-meinl-v?ref=rss",
+   "zeit": "2026-12-23T17:53:54.000Z",
    "quelle": "derStandard"
+  },
+  {
+   "titel": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
+   "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
+   "zeit": "2026-12-23T14:16:50.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
@@ -111,15 +117,9 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Marktbericht: DAX klettert weiter",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-   "zeit": "2026-12-23T09:35:55.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-   "zeit": "2026-12-22T08:30:37.000Z",
+   "titel": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
+   "zeit": "2026-12-23T13:00:29.000Z",
    "quelle": "tagesschau"
   },
   {
