@@ -1,9 +1,9 @@
 {
  "v": 1,
- "stand": "2026-12-26T10:44:37.379Z",
+ "stand": "2026-12-27T10:50:11.418Z",
  "zins": {
   "wert": 2.75,
-  "datum": "2026-12-26"
+  "datum": "2026-12-27"
  },
  "eurusd": {
   "wert": 1.0695,
@@ -63,7 +63,7 @@
    "datum": "2026-12-23",
    "tag": 1.4097549898187234,
    "monat": 3.8218388456604524,
-   "veraltet": false
+   "veraltet": true
   },
   {
    "sym": "^ATX",
@@ -73,29 +73,29 @@
    "datum": "2026-12-23",
    "tag": 0.7678874079656284,
    "monat": -0.016707169362040197,
-   "veraltet": false
+   "veraltet": true
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3409.7241245178825,
+   "wert": 3414.212248714353,
    "waehrung": "EUR",
    "datum": "2026-12-24",
-   "tag": 0.6163522329641014,
-   "monat": 5.981298747001307
+   "tag": 0.7487907143562733,
+   "monat": 3.0942730151410247
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Ohne diesen europäischen Konzern gibt es keine modernen KI-Chips. Die USA bringen ihn in Bedrängnis",
-   "link": "https://www.derstandard.at/story/3000000355754/ohne-diesen-europaeischen-konzern-gibt-es-keine-modernen-ki-chips-die-usa-bringen-ihn-in-bedraengnis?ref=rss",
-   "zeit": "2026-12-23T17:01:54.000Z",
-   "quelle": "derStandard"
-  },
-  {
    "titel": "Gold hat seit Jänner ein Drittel an Wert eingebüßt – wird der Trend anhalten?",
    "link": "https://www.derstandard.at/story/3000000355521/gold-hat-seit-jaenner-ein-drittel-an-wert-eingebuesst-wird-der-trend-anhalten?ref=rss",
    "zeit": "2026-12-23T14:00:00.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Ohne diesen europäischen Konzern gibt es keine modernen KI-Chips. Die USA bringen ihn in Bedrängnis",
+   "link": "https://www.derstandard.at/story/3000000355754/ohne-diesen-europaeischen-konzern-gibt-es-keine-modernen-ki-chips-die-usa-bringen-ihn-in-bedraengnis?ref=rss",
+   "zeit": "2026-12-23T17:01:54.000Z",
    "quelle": "derStandard"
   },
   {
