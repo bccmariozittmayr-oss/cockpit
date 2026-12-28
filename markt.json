@@ -1,9 +1,9 @@
 {
  "v": 1,
- "stand": "2026-12-27T10:50:11.418Z",
+ "stand": "2026-12-28T12:41:18.825Z",
  "zins": {
   "wert": 2.75,
-  "datum": "2026-12-27"
+  "datum": "2026-12-28"
  },
  "eurusd": {
   "wert": 1.0695,
@@ -33,7 +33,7 @@
    "datum": "2026-12-24",
    "tag": 0.7916934816939225,
    "monat": 2.7396565137224327,
-   "veraltet": false
+   "veraltet": true
   },
   {
    "sym": "EEM",
@@ -43,7 +43,7 @@
    "datum": "2026-12-24",
    "tag": 0.2985633785435926,
    "monat": 1.2588635908934886,
-   "veraltet": false
+   "veraltet": true
   },
   {
    "sym": "^NDX",
@@ -53,73 +53,73 @@
    "datum": "2026-12-24",
    "tag": 0.4969334613686316,
    "monat": 7.511870301866086,
-   "veraltet": false
+   "veraltet": true
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 26305.619140625,
+   "wert": 26341.599609375,
    "waehrung": "EUR",
-   "datum": "2026-12-23",
-   "tag": 1.4097549898187234,
-   "monat": 3.8218388456604524,
-   "veraltet": true
+   "datum": "2026-12-28",
+   "tag": 0.13677864245527083,
+   "monat": 3.814661230833738,
+   "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6340.9501953125,
+   "wert": 6362.35009765625,
    "waehrung": "EUR",
-   "datum": "2026-12-23",
-   "tag": 0.7678874079656284,
-   "monat": -0.016707169362040197,
-   "veraltet": true
+   "datum": "2026-12-28",
+   "tag": 0.33748731159519707,
+   "monat": 1.0824197515655554,
+   "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3414.212248714353,
+   "wert": 3371.201496026181,
    "waehrung": "EUR",
-   "datum": "2026-12-24",
-   "tag": 0.7487907143562733,
-   "monat": 3.0942730151410247
+   "datum": "2026-12-28",
+   "tag": -1.2869442055422509,
+   "monat": 1.0679904736529133
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Gold hat seit Jänner ein Drittel an Wert eingebüßt – wird der Trend anhalten?",
-   "link": "https://www.derstandard.at/story/3000000355521/gold-hat-seit-jaenner-ein-drittel-an-wert-eingebuesst-wird-der-trend-anhalten?ref=rss",
-   "zeit": "2026-12-23T14:00:00.000Z",
+   "titel": "Wasser als Anlagethema: Investieren in das \"Blaue Gold\"",
+   "link": "https://www.derstandard.at/story/3000000349550/wasser-als-anlagethema-investieren-in-das-blaue-gold?ref=rss",
+   "zeit": "2026-12-28T11:00:00.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Ohne diesen europäischen Konzern gibt es keine modernen KI-Chips. Die USA bringen ihn in Bedrängnis",
-   "link": "https://www.derstandard.at/story/3000000355754/ohne-diesen-europaeischen-konzern-gibt-es-keine-modernen-ki-chips-die-usa-bringen-ihn-in-bedraengnis?ref=rss",
-   "zeit": "2026-12-23T17:01:54.000Z",
+   "titel": "Weniger Risiko nach Kuba-Angriff: Bitcoin fällt unter 48.000 US-Dollar",
+   "link": "https://www.derstandard.at/story/3000000356114/bitcoin-f228llt-unter-48000-us-dollar?ref=rss",
+   "zeit": "2026-12-28T12:12:41.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "\"Ich war der Idiot\": Ex-Meinl-Bankchef Weinzierl belastet Julius Lindbergh Meinl V.",
-   "link": "https://www.derstandard.at/story/3000000355678/ich-war-der-idiot-ex-meinl-bankchef-weinzierl-belastet-julius-lindbergh-meinl-v?ref=rss",
-   "zeit": "2026-12-23T17:53:54.000Z",
+   "titel": "Sorgen über Handels- und Geopolitik bremsen Börsen nach Weihnachten aus",
+   "link": "https://www.derstandard.at/story/3000000356057/m196rkte-sorgen-252ber-handels-und-geopolitik-bremsen-dax-rally-aus?ref=rss",
+   "zeit": "2026-12-28T09:29:12.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-   "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
-   "zeit": "2026-12-23T14:16:50.000Z",
+   "titel": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+   "zeit": "2026-12-27T13:59:27.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
-   "zeit": "2026-12-23T10:55:17.000Z",
+   "titel": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
+   "zeit": "2026-12-28T09:05:55.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
-   "zeit": "2026-12-23T13:00:29.000Z",
+   "titel": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+   "link": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+   "zeit": "2026-12-14T19:15:41.000Z",
    "quelle": "tagesschau"
   },
   {
