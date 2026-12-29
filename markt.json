@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-28T12:41:18.825Z",
+ "stand": "2026-12-29T11:51:31.176Z",
  "zins": {
   "wert": 2.75,
-  "datum": "2026-12-28"
+  "datum": "2026-12-29"
  },
  "eurusd": {
-  "wert": 1.0695,
-  "datum": "2026-12-24",
-  "vortag": 1.0678,
-  "erster": 1.099,
-  "monat": -2.684258416742502
+  "wert": 1.0677,
+  "datum": "2026-12-28",
+  "vortag": 1.0695,
+  "erster": 1.0939,
+  "monat": -2.3951001005576344
  },
  "inflation": {
   "at": {
@@ -28,68 +28,74 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 199.8800048828125,
+   "wert": 199.3699951171875,
    "waehrung": "USD",
-   "datum": "2026-12-24",
-   "tag": 0.7916934816939225,
-   "monat": 2.7396565137224327,
-   "veraltet": true
+   "datum": "2026-12-28",
+   "tag": -0.25515797136587137,
+   "monat": 0.5649407905107262,
+   "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 57.11000061035156,
+   "wert": 56.77000045776367,
    "waehrung": "USD",
-   "datum": "2026-12-24",
-   "tag": 0.2985633785435926,
-   "monat": 1.2588635908934886,
-   "veraltet": true
+   "datum": "2026-12-28",
+   "tag": -0.5953425826548897,
+   "monat": -5.003343286059215,
+   "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 28003.509765625,
+   "wert": 27924.630859375,
    "waehrung": "USD",
-   "datum": "2026-12-24",
-   "tag": 0.4969334613686316,
-   "monat": 7.511870301866086,
-   "veraltet": true
+   "datum": "2026-12-28",
+   "tag": -0.28167507183983753,
+   "monat": 3.1745336460400564,
+   "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 26341.599609375,
+   "wert": 26474.560546875,
    "waehrung": "EUR",
-   "datum": "2026-12-28",
-   "tag": 0.13677864245527083,
-   "monat": 3.814661230833738,
+   "datum": "2026-12-29",
+   "tag": 0.075527446253143,
+   "monat": 4.338672486345496,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6362.35009765625,
+   "wert": 6425.4599609375,
    "waehrung": "EUR",
-   "datum": "2026-12-28",
-   "tag": 0.33748731159519707,
-   "monat": 1.0824197515655554,
+   "datum": "2026-12-29",
+   "tag": 0.6541623877585057,
+   "monat": 2.085083483165162,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3371.201496026181,
+   "wert": 3378.664327380116,
    "waehrung": "EUR",
-   "datum": "2026-12-28",
-   "tag": -1.2869442055422509,
-   "monat": 1.0679904736529133
+   "datum": "2026-12-29",
+   "tag": 0.28812412076857363,
+   "monat": 0.8216721722891895
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Wasser als Anlagethema: Investieren in das \"Blaue Gold\"",
-   "link": "https://www.derstandard.at/story/3000000349550/wasser-als-anlagethema-investieren-in-das-blaue-gold?ref=rss",
-   "zeit": "2026-12-28T11:00:00.000Z",
+   "titel": "Top 100-Konzerne: US-Konzerne gewinnen an Wert, Europäer verlieren",
+   "link": "https://www.derstandard.at/story/3000000356192/top-100-konzerne-us-konzerne-gewinnen-an-wert-europ228er-verlieren?ref=rss",
+   "zeit": "2026-12-29T05:38:57.000Z",
+   "quelle": "derStandard"
+  },
+  {
+   "titel": "Es ist leichter, nach Öl und Gas als nach Tiefenwärme zu bohren – an der Technik liegt das nicht",
+   "link": "https://www.derstandard.at/story/3000000355781/es-ist-leichter-nach-oel-und-gas-als-nach-tiefenwaerme-zu-bohren-an-der-technik-liegt-das-nicht?ref=rss",
+   "zeit": "2026-12-28T16:00:00.000Z",
    "quelle": "derStandard"
   },
   {
@@ -99,27 +105,21 @@
    "quelle": "derStandard"
   },
   {
-   "titel": "Sorgen über Handels- und Geopolitik bremsen Börsen nach Weihnachten aus",
-   "link": "https://www.derstandard.at/story/3000000356057/m196rkte-sorgen-252ber-handels-und-geopolitik-bremsen-dax-rally-aus?ref=rss",
-   "zeit": "2026-12-28T09:29:12.000Z",
-   "quelle": "derStandard"
-  },
-  {
-   "titel": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
-   "zeit": "2026-12-27T13:59:27.000Z",
+   "titel": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
+   "zeit": "2026-12-29T11:47:28.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
-   "zeit": "2026-12-28T09:05:55.000Z",
+   "titel": "Was ist beim Böllern erlaubt - und was nicht?",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
+   "zeit": "2026-12-28T11:46:10.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-   "link": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-   "zeit": "2026-12-14T19:15:41.000Z",
+   "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
+   "zeit": "2026-12-28T14:13:30.000Z",
    "quelle": "tagesschau"
   },
   {
