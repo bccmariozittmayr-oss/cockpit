@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-29T11:51:31.176Z",
+ "stand": "2026-12-30T11:26:43.038Z",
  "zins": {
   "wert": 2.75,
-  "datum": "2026-12-29"
+  "datum": "2026-12-30"
  },
  "eurusd": {
-  "wert": 1.0677,
-  "datum": "2026-12-28",
-  "vortag": 1.0695,
-  "erster": 1.0939,
-  "monat": -2.3951001005576344
+  "wert": 1.0662,
+  "datum": "2026-12-29",
+  "vortag": 1.0677,
+  "erster": 1.0963,
+  "monat": -2.74559883243638
  },
  "inflation": {
   "at": {
@@ -28,81 +28,87 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 199.3699951171875,
+   "wert": 198.66000366210938,
    "waehrung": "USD",
-   "datum": "2026-12-28",
-   "tag": -0.25515797136587137,
-   "monat": 0.5649407905107262,
+   "datum": "2026-12-29",
+   "tag": -0.3561175063784283,
+   "monat": 0.20681143107661448,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 56.77000045776367,
+   "wert": 56.72999954223633,
    "waehrung": "USD",
-   "datum": "2026-12-28",
-   "tag": -0.5953425826548897,
-   "monat": -5.003343286059215,
+   "datum": "2026-12-29",
+   "tag": -0.07046136199541086,
+   "monat": -5.070279224229967,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 27924.630859375,
+   "wert": 27755.76953125,
    "waehrung": "USD",
-   "datum": "2026-12-28",
-   "tag": -0.28167507183983753,
-   "monat": 3.1745336460400564,
+   "datum": "2026-12-29",
+   "tag": -0.6047038865987675,
+   "monat": 2.550633231102295,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 26474.560546875,
+   "wert": 26572.400390625,
    "waehrung": "EUR",
-   "datum": "2026-12-29",
-   "tag": 0.075527446253143,
-   "monat": 4.338672486345496,
+   "datum": "2026-12-30",
+   "tag": 0.2972780024451671,
+   "monat": 4.724268288590139,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6425.4599609375,
+   "wert": 6427.64013671875,
    "waehrung": "EUR",
-   "datum": "2026-12-29",
-   "tag": 0.6541623877585057,
-   "monat": 2.085083483165162,
+   "datum": "2026-12-30",
+   "tag": 0.0752019455804609,
+   "monat": 2.1197212255197773,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3378.664327380116,
+   "wert": 3333.7084058748355,
    "waehrung": "EUR",
-   "datum": "2026-12-29",
-   "tag": 0.28812412076857363,
-   "monat": 0.8216721722891895
+   "datum": "2026-12-30",
+   "tag": -0.13465816410592746,
+   "monat": -0.30158555623011063
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Top 100-Konzerne: US-Konzerne gewinnen an Wert, Europäer verlieren",
-   "link": "https://www.derstandard.at/story/3000000356192/top-100-konzerne-us-konzerne-gewinnen-an-wert-europ228er-verlieren?ref=rss",
-   "zeit": "2026-12-29T05:38:57.000Z",
+   "titel": "Wiener-Börse-Chef lobt Kapitalmarktpolitik: \"Mehr Bewegung war nie\"",
+   "link": "https://www.derstandard.at/story/3000000356339/wiener-b246rse-chef-zur-kapitalmarktpolitik-mehr-bewegung-war-nie?ref=rss",
+   "zeit": "2026-12-30T07:58:51.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Es ist leichter, nach Öl und Gas als nach Tiefenwärme zu bohren – an der Technik liegt das nicht",
-   "link": "https://www.derstandard.at/story/3000000355781/es-ist-leichter-nach-oel-und-gas-als-nach-tiefenwaerme-zu-bohren-an-der-technik-liegt-das-nicht?ref=rss",
-   "zeit": "2026-12-28T16:00:00.000Z",
+   "titel": "Umfragen zeigen breite Unterstützung für Euro - auch in Österreich",
+   "link": "https://www.derstandard.at/story/3000000356338/umfragen-zeigen-breite-unterst252tzung-f252r-euro-auch-in-214sterreich?ref=rss",
+   "zeit": "2026-12-30T07:38:30.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Weniger Risiko nach Kuba-Angriff: Bitcoin fällt unter 48.000 US-Dollar",
-   "link": "https://www.derstandard.at/story/3000000356114/bitcoin-f228llt-unter-48000-us-dollar?ref=rss",
-   "zeit": "2026-12-28T12:12:41.000Z",
+   "titel": "Geldwäscheprävention: Wiener Vakifbank muss 60.000 Euro Strafe zahlen",
+   "link": "https://www.derstandard.at/story/3000000356206/geldwaeschepraevention-wiener-vakifbank-muss-60000-euro-strafe-zahlen?ref=rss",
+   "zeit": "2026-12-29T16:59:59.000Z",
    "quelle": "derStandard"
+  },
+  {
+   "titel": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+   "zeit": "2026-12-30T11:18:37.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
@@ -111,15 +117,9 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Was ist beim Böllern erlaubt - und was nicht?",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
-   "zeit": "2026-12-28T11:46:10.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
-   "zeit": "2026-12-28T14:13:30.000Z",
+   "titel": "Marktbericht: DAX startet kleinen Endspurt",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+   "zeit": "2026-12-30T08:58:05.000Z",
    "quelle": "tagesschau"
   },
   {
