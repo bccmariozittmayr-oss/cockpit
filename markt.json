@@ -1,16 +1,16 @@
 {
  "v": 1,
- "stand": "2026-12-30T11:26:43.038Z",
+ "stand": "2026-12-31T11:45:34.200Z",
  "zins": {
   "wert": 2.75,
-  "datum": "2026-12-30"
+  "datum": "2026-12-31"
  },
  "eurusd": {
-  "wert": 1.0662,
-  "datum": "2026-12-29",
-  "vortag": 1.0677,
-  "erster": 1.0963,
-  "monat": -2.74559883243638
+  "wert": 1.0597,
+  "datum": "2026-12-30",
+  "vortag": 1.0662,
+  "erster": 1.0935,
+  "monat": -3.0909922267946754
  },
  "inflation": {
   "at": {
@@ -28,98 +28,98 @@
   {
    "sym": "URTH",
    "name": "Weltaktien (MSCI World, $)",
-   "wert": 198.66000366210938,
+   "wert": 197.10000610351562,
    "waehrung": "USD",
-   "datum": "2026-12-29",
-   "tag": -0.3561175063784283,
-   "monat": 0.20681143107661448,
+   "datum": "2026-12-30",
+   "tag": -0.7852600069650051,
+   "monat": -0.5800725833464693,
    "veraltet": false
   },
   {
    "sym": "EEM",
    "name": "Schwellenländer (MSCI EM, $)",
-   "wert": 56.72999954223633,
+   "wert": 56.369998931884766,
    "waehrung": "USD",
-   "datum": "2026-12-29",
-   "tag": -0.07046136199541086,
-   "monat": -5.070279224229967,
+   "datum": "2026-12-30",
+   "tag": -0.6345859567362333,
+   "monat": -5.672689901041927,
    "veraltet": false
   },
   {
    "sym": "^NDX",
    "name": "Nasdaq 100 (US-Technik)",
-   "wert": 27755.76953125,
+   "wert": 27555.1796875,
    "waehrung": "USD",
-   "datum": "2026-12-29",
-   "tag": -0.6047038865987675,
-   "monat": 2.550633231102295,
+   "datum": "2026-12-30",
+   "tag": -0.722696027304004,
+   "monat": 1.8095038787660167,
    "veraltet": false
   },
   {
    "sym": "^GDAXI",
    "name": "DAX",
-   "wert": 26572.400390625,
+   "wert": 26585.060546875,
    "waehrung": "EUR",
    "datum": "2026-12-30",
-   "tag": 0.2972780024451671,
-   "monat": 4.724268288590139,
+   "tag": 0.34506364440052284,
+   "monat": 4.774163126098618,
    "veraltet": false
   },
   {
    "sym": "^ATX",
    "name": "ATX (Wien)",
-   "wert": 6427.64013671875,
+   "wert": 6441.31982421875,
    "waehrung": "EUR",
    "datum": "2026-12-30",
-   "tag": 0.0752019455804609,
-   "monat": 2.1197212255197773,
+   "tag": 0.28818796533198743,
+   "monat": 2.337058513270529,
    "veraltet": false
   },
   {
    "sym": "GOLD",
    "name": "Gold (€ je Unze)",
-   "wert": 3333.7084058748355,
+   "wert": 3362.8386313638293,
    "waehrung": "EUR",
-   "datum": "2026-12-30",
-   "tag": -0.13465816410592746,
-   "monat": -0.30158555623011063
+   "datum": "2026-12-31",
+   "tag": 1.467581210965574,
+   "monat": 0.31272831075133123
   }
  ],
  "schlagzeilen": [
   {
-   "titel": "Wiener-Börse-Chef lobt Kapitalmarktpolitik: \"Mehr Bewegung war nie\"",
-   "link": "https://www.derstandard.at/story/3000000356339/wiener-b246rse-chef-zur-kapitalmarktpolitik-mehr-bewegung-war-nie?ref=rss",
-   "zeit": "2026-12-30T07:58:51.000Z",
+   "titel": "Trump verhängt Zölle auf Kupfer, Preise schnellen hoch",
+   "link": "https://www.derstandard.at/story/3000000356474/trump-verh228ngt-z246lle-auf-kupfer-preise-schnellen-hoch?ref=rss",
+   "zeit": "2026-12-31T09:36:21.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Umfragen zeigen breite Unterstützung für Euro - auch in Österreich",
-   "link": "https://www.derstandard.at/story/3000000356338/umfragen-zeigen-breite-unterst252tzung-f252r-euro-auch-in-214sterreich?ref=rss",
-   "zeit": "2026-12-30T07:38:30.000Z",
+   "titel": "\"Haben Kunden abgezockt\" – Aussage bringt Gucci unter Druck, Aktie gibt nach",
+   "link": "https://www.derstandard.at/story/3000000356418/gucci-unter-druck-wegen-abf228lliger-aussagen-252ber-kunden?ref=rss",
+   "zeit": "2026-12-30T13:49:10.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "Geldwäscheprävention: Wiener Vakifbank muss 60.000 Euro Strafe zahlen",
-   "link": "https://www.derstandard.at/story/3000000356206/geldwaeschepraevention-wiener-vakifbank-muss-60000-euro-strafe-zahlen?ref=rss",
-   "zeit": "2026-12-29T16:59:59.000Z",
+   "titel": "Belgien, Niederlande, Hamburg, Malta, China – viele Banken von Hackerangriffen betroffen",
+   "link": "https://www.derstandard.at/story/3000000356414/hackerangriffe-belgische-und-niederl228ndische-banken-schr228nken-dienste-weiter-ein?ref=rss",
+   "zeit": "2026-12-30T13:31:39.000Z",
    "quelle": "derStandard"
   },
   {
-   "titel": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
-   "zeit": "2026-12-30T11:18:37.000Z",
+   "titel": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+   "zeit": "2026-12-30T18:37:32.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
-   "zeit": "2026-12-29T11:47:28.000Z",
+   "titel": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+   "zeit": "2026-12-30T12:14:26.000Z",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Marktbericht: DAX startet kleinen Endspurt",
+   "titel": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-   "zeit": "2026-12-30T08:58:05.000Z",
+   "zeit": "2026-12-30T14:15:59.000Z",
    "quelle": "tagesschau"
   },
   {
