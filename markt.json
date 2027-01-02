@@ -1,9 +1,9 @@
 {
  "v": 1,
- "stand": "2027-01-01T11:59:10.792Z",
+ "stand": "2027-01-02T10:58:54.134Z",
  "zins": {
   "wert": 2.75,
-  "datum": "2027-01-01"
+  "datum": "2027-01-02"
  },
  "eurusd": {
   "wert": 1.0585,
@@ -87,6 +87,12 @@
  ],
  "schlagzeilen": [
   {
+   "titel": "Frauenanteil in DAX-Vorständen steigt auf Rekordhoch",
+   "link": "https://www.derstandard.at/story/3000000356584/frauenanteil-in-dax-vorst228nden-steigt-auf-rekordhoch?ref=rss",
+   "zeit": "2027-01-02T10:48:36.000Z",
+   "quelle": "derStandard"
+  },
+  {
    "titel": "Chinesisches Gericht erklärt Evergrandes Immobilientochter für bankrott",
    "link": "https://www.derstandard.at/story/3000000356511/gericht-erkl228rt-evergrandes-immobilientochter-f252r-bankrott?ref=rss",
    "zeit": "2027-01-01T07:22:21.000Z",
@@ -99,10 +105,10 @@
    "quelle": "derStandard"
   },
   {
-   "titel": "Trump verhängt Zölle auf Kupfer und kanadische Autos",
-   "link": "https://www.derstandard.at/story/3000000356474/trump-verh228ngt-z246lle-auf-kupfer-preise-schnellen-hoch?ref=rss",
-   "zeit": "2026-12-31T09:36:21.000Z",
-   "quelle": "derStandard"
+   "titel": "Mindestlohn auf 14,60 Euro gestiegen",
+   "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+   "zeit": "2027-01-01T14:54:06.000Z",
+   "quelle": "tagesschau"
   },
   {
    "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
@@ -114,12 +120,6 @@
    "titel": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
    "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
    "zeit": "2027-01-01T06:42:01.000Z",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-   "zeit": "2026-12-30T18:37:32.000Z",
    "quelle": "tagesschau"
   },
   {
